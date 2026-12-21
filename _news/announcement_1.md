@@ -1,8 +1,9 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-11-25 19:25:00+0800
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Our new DIHCA paper, **Digging into the Interior of Hot Cores with ALMA (DIHCA). VIII. Feeding a High-mass Binary System in the Making**, was just published in [*The Astrophysical Journal*](https://doi.org/10.3847/1538-4357/aebc71)!
+Read it on [arXiv](https://arxiv.org/abs/2611.08641) or check tee [publications page]({{ '/publications/' | relative_url }}).
