@@ -1,56 +1,32 @@
 cv:
   name: Fernando Olguin
-  label: Astronomer
-  email: f.olguin_at_yukawa.kyoto-u.ac.jp
-  location: Kyoto, Japan
-  image: ""
-  summary: 
+  #label: Astronomer
+  email: f.olguin@yukawa.kyoto-u.ac.jp
+  website: https://folguinch.github.io
+  location: Yukawa Institute for Theoretical Physics, Kyoto University, Kitashirakawa Oiwakecho, Kyoto 606-8502, Japan
 
   social_networks:
+    - network: ORCID
+      username: 0000-0002-8250-6827
     - network: GitHub
       username: folguinch
     - network: LinkedIn
       username: folguin
 
-  address:
-    street: Kitashirakawa Oiwakecho
-    city: Kyoto
-    region: Kyoto
-    postalCode: 606-8502
-    countryCode: JP
+  #address:
+  #  street: Kitashirakawa Oiwakecho
+  #  city: Kyoto
+  #  region: Kyoto
+  #  postalCode: 606-8502
+  #  countryCode: JP
 
   sections:
-    Education:
-      - institution: University of Leeds
-        location: Leeds, UK
-        url: https://www.leeds.ac.uk/
-        area: Astrophysics
-        studyType: PhD
-        start_date: 2013
-        end_date: 2017
-        score: ""
-        courses: ""
-        highlights:
-          - Thesis [*The circumstellar matter distribution of massive young stellar objects*](http://etheses.whiterose.ac.uk/17246/)
-          - Massive young stellar objects may be resolved at 70 micron in Herschel Hi-GAL observations depending on their luminosity and distance.
-          - Detailed multi-wavelength radiative transfer modelling of the high-mass YSO AFGL 2591.
-
-      - institution: Universidad de Chile
-        location: Santiago, Chile
-        area: Astronomy
-        studyType: MSc
-        start_date: 2010
-        end_date: 2012
-        highlights:
-          - Thesis *Physical properties of dense cores using sub-mm observations*
-          - Radiative transfer modelling of APEX/LABOCA observations of 17 high-mass clumps.
-
     Experience:
       - company: Yukawa Institute for Theoretical Physiscs, Kyoto University
         position: Project Assistant Professor
         location: Kyoto, JP
-        start_date: 2024
-        end_date: now
+        start_date: 2024-09
+        end_date: present
         summary: Study of disk kinematics in high-mass star forming regions.
         highlights:
           - Disk kinematics from ALMA observations of 30 high-mass fields.
@@ -59,11 +35,308 @@ cv:
       - company: Institute of Astronomy, National Tsing Hua University
         position: Postdoctoral Researcher
         location: Hsinchu, TW
-        start_date: 2017
-        end_date: 2024
+        start_date: 2017-09
+        end_date: 2024-08
         summary: Data reduction and analysis of ALMA observations of high-mass star forming regions.
         highlights:
           - Start of DIHCA project.
+
+    Education:
+      - institution: University of Leeds
+        location: Leeds, UK
+        url: https://www.leeds.ac.uk/
+        area: Astrophysics
+        supervisor: "Supervisor: Prof. Melvin Hoare"
+        studyType: PhD
+        degree: PhD
+        start_date: 2013
+        end_date: 2017
+        score: ""
+        courses: ""
+        summary: "Analysis and 3-D radiative transfer modelling of multi-wavelength high-resolution continuum and molecular line data of high-mass cores"
+        highlights:
+          - "Thesis: [*The circumstellar matter distribution of massive young stellar objects*](http://etheses.whiterose.ac.uk/17246/)"
+          - Massive young stellar objects may be resolved at 70 micron in Herschel Hi-GAL observations depending on their luminosity and distance.
+          - Detailed multi-wavelength radiative transfer modelling of the high-mass YSO AFGL 2591.
+
+      - institution: Universidad de Chile
+        location: Santiago, Chile
+        area: Astronomy
+        studyType: MSc
+        degree: MSc
+        supervisor: "Supervisor: Prof. Diego Mardones"
+        start_date: 2010
+        end_date: 2012
+        summary: Analysis and 3-D radiative transfer modelling of multi-wavelength high-resolution continuum and molecular line data of high-mass cores
+        highlights:
+          - "Thesis *Physical properties of dense cores using sub-mm observations*"
+          - Radiative transfer modelling of APEX/LABOCA observations of 17 high-mass clumps.
+          - Analysis of IRAM 30m telescope CO data from jet/outflow emission (guided by Prof. Bertrand Lefloch at IPAG, France, 2009)
+
+      - institution: Universidad de Chile
+        location: Santiago, Chile
+        area: Astronomy
+        studyType: BS
+        degree: BS
+        start_date: 2005
+        end_date: 2009
+        highlights:
+          - Analysis of the (sub)mm spectral index distribution of dense cores from APEX/LABOCA and SEST/SIMBA maps (guided by Prof. Guido Garay and Prof. Diego Mardones, 2009)
+          - Spectroscopic distances of nearby stars (guided by Prof. Edgardo Costa, 2008)
+          - Study of the dust mass and temperature of dense cores from APEX/LABOCA maps (guided by Prof. Diego Mardones and Prof. Guido Garay, 2007)
+
+    Projects:
+      - name: Digging into the Interior of Hot Cores with ALMA (DIHCA)
+        summary: Study of high-mass star forming regions with high-resolution ALMA observations.
+        highlights:
+          - Data reduction leader responsible of delivering science-ready data
+          - Gas kinematic studies
+          - Streamer and kinematics modeling
+          - 5 DIHCA publications, including one kinematics review paper 
+        start_date: 2020
+        end_date: present
+
+      - name: ALMA-UNIC Large Program
+        summary: Co-lead of data reduction team
+        start_date: 2024
+        end_date: present
+        highlights:
+          - Data reduction pipeline developer
+          - Data reduction and imaging of giant molecular clouds at early stages
+
+      - name: ALMA-IMF Large Program
+        summary: Member of data reduction team
+        start_date: 2021
+        end_date: present
+        highlights:
+          - Data reduction and imaging of molecular clumps forming high-mass stars
+
+    Conferences:
+      - name: Star Formation in Different Environments
+        date: 2025-08
+        location: Quy Nhon, Vietnam
+        summary: "Poster: *Rotation and infall in high-mass YSOs*"
+
+      - name: Protostar and Planets VII
+        date: 2023-04
+        location: Kyoto, Japan
+        summary: "Poster: *The zoo of massive YSO disks and substructures at ~100 au scales*"
+     
+      - name: "ALMA2019: Science Results and Cross-Facility Synergies"
+        date: 2019-10
+        location: Cagliari, Italy
+        summary: "Poster: *A close-up into the massive YSO SDC335-MM1 with ALMA*"
+
+      - name: "Tracing the Flow: Galactic Environments and the Formation of Massive Stars"
+        date: 2018-07
+        location: Lake Windermere, UK
+        summary: "Presentation: *Density, temperature and kinematics of the MYSO AFGL 2591*"
+
+      - name: "Magnetic Fields or Turbulence: Which is the critical factor for the formation of stars and planetary disks?"
+        date: 2018-02
+        location: Hsinchu, Taiwan
+        summary: "Poster: *Inner envelope rotation of the massive YSO GL 2591*"
+
+      - name: "Star Formation 2016"
+        date: 2016-08
+        location: Exeter, UK
+        summary: "Poster and presentation: *The physical properties of the massive YSO AFGL 2591*"
+
+      - name: "Soul of high-mass star formation"
+        date: 2015-03
+        location: Puerto Varas, Chile
+        summary: "Presentation: *The circumstellar matter distribution of the proto-typical MYSO GL 2591*"
+
+    Meetings:
+      - name: "ALMA/45m/ASTE Users Meeting 2026"
+        date: 2026-12
+        location: Tokyo, Japan
+        summary: "Presentation: *Gas kinematics in high-mass YSOs with ALMA*"
+
+      - name: "Keihan Astrophysics Meeting Fall 2026"
+        date: 2026-10
+        location: Kyoto, Japan
+        summary: "Presentation: *Rotation and infall in high-mass YSOs"
+
+      - name: ASJ Spring Annual Meeting
+        date: 2026-09
+        location: Okayama, Japan
+        summary: "Presentation: *Gas kinematics in the potential high-mass binary NGC6334 ALMAe9*"
+
+      - name: ASJ Spring Annual Meeting
+        date: 2026-03
+        location: Kyoto, Japan
+
+      - name: "NTHU star/planet formation and astrochemistry"
+        date: 2025-12
+        location: Hsinchu, Taiwan
+        summary: "Invited talk: *Disk candidates in high-mass hot cores with ALMA*"
+     
+      - name: "ALMA/45m/ASTE Users Meeting"
+        date: 2015-12
+        location: Tokyo, Japan
+        summary: "Presentation: *Disk candidates in high-mass hot cores with ALMA*"
+
+      - name: East Asia ALMA Science Workshop
+        date: 2025-09
+        location: Kagoshima, Japan
+        summary: "Presentation: *Rotation and infall in high-mass YSOs*"
+
+      - name: ASJ Autumn Annual Meeting
+        date: 2025-09
+        location: Shimonoseki, Japan
+        summary: "Presentation: *Rotation and infall in high-mass hot cores*"
+
+      - name: East Asia ALMA Science and Data Analysis Workshops
+        date: 2024-07
+        location: Seoul, South Korea
+        highlights: 
+          - "Presentation: *Inflows in the high-mass YSO G336.01-0.82: from envelope into the disk*"
+          - Data analysis workshop mentor
+  
+      - name: ASROC Annual Meeting
+        date: 2024-05
+        location: Changhua, Taiwan
+        summary: "Poster: *Inflows in G336.01-0.82: from envelope into the disk*"
+
+      - name: ASROC Annual Meeting
+        date: 2023-05
+        location: Kaohsiung, Taiwan
+        summary: "Presentation: *Infall streams in the high-mass protostellar core G336.01-0.82*"
+
+      - name: East Asia ALMA Science Workshop
+        date: 2023-02
+        location: New Taipei City, Taiwan
+        summary: "Presentation: *Spiral features in high-mass protostellar cores at 100 au scales*"
+
+      - name: ASROC Annual Meeting
+        date: 2020-09 
+        location: Taipei, Taiwan
+        summary: "Presentation: *Looking into the high-mass star-forming core G335.579-0.272 MM1 with ALMA*"
+
+      - name: East Asia ALMA Science Workshop
+        date: 2020-02
+        location: Taipei, Taiwan
+        summary: "Presentation: *Dissecting the massive YSO G335-MM1: a potential multiple system?*"
+
+      - name: ASROC Annual Meeting
+        date: 2019-05
+        location: Taichung, Taiwan
+        summary: "Poster: *Density, temperature and kinematics of the massive proto-star GL 2591*"
+
+      - name: East Asia ALMA Science Workshop
+        date: 2017-11
+        location: Daejeon, South Korea
+        summary: "Presentation: *The physical properties of massive young stellar objects*"
+
+      - name: Northern Star Formation Meeting
+        date: 2016-09
+        location: Leeds, UK
+        summary: "Presentation: *The circumstellar matter distribution of AFGL 2591*"
+
+      - name: Postgraduate symposium
+        date: 2014-04
+        location: Leeds, UK
+        summary: "Poster: *The circumstellar matter distribution of the proto-typical massive protostar AFGL 2591*"
+
+      - name: Anglo-French Star Formation Meeting
+        date: 2013-07
+        location: Leeds, UK
+        summary: "Presentation: *Studying the matter distribution of MYSOs with Herschel 70 μm imaging*"
+
+    Workshops:
+      - name: 16th Synthesis Imaging Workshop
+        date: 2018-05
+        location: Socorro, US
+
+      - name: IRAM 30m summer school
+        date: 2011-09
+        location: Granada, Spain
+
+      - name: ALMA Early Science Users Workshop
+        date: 2011-05
+        location: Santiago, Chile
+
+      - name: Workshop on Star Formation and Galaxies with Early ALMA
+        date: 2010-12
+        location: Santiago, Chile
+
+      - name: "Workshop on Star Formation: The Pre-ALMA Stage"
+        date: 2009-07
+        location: Santiago, Chile
+
+    Observations:
+      - name: Accepted ALMA proposals
+        highlights:
+          - "*Feeding high-mass protostars* (B rank 2025)"
+          - "*Infall and rotation at the edge of MYSO disks* (C rank 2024-2025)"
+
+      - name: JPS observations at JCMT
+        date: 2014
+
+      - name: ASTE
+        date: 2011
+
+      - name: IRAM 30m summer school
+        date: 2011
+
+      - name: "CTIO 1.5m telescope"
+        date: 2008
+
+    Teaching:
+      - position: Demonstrator
+        start_date: 2013
+        end_date: 2017
+        company: University of Leeds
+        location: Leeds, UK
+        highlights:
+          - "*Advanced Experimental Techniques and Analysis* (7 terms)"
+          - "*Computing 2* (2 terms)"
+          - "*Physics Laboratory for Geophysicists* (1 term)}"
+
+      - position: Teaching Assistant
+        start_date: 2009
+        end_date: 2012
+        company: Universidad de Chile
+        location: Santiago, Chile
+        highlights:
+          - "*Introductory Astronomy* (5 terms)"
+          - "*Stellar Astrophysics* (2 terms)"
+
+    Skills:
+      - label: Astrophysics
+        name: Astrophysics
+        level: Master
+        icon: fa-solid fa-hashtag
+        details: "Kinematics modelling, ALMA data reduction (CASA)"
+        keywords: "Kinematics modelling, ALMA data reduction (CASA)"
+
+      - label: Programming/coding
+        name: Programming/coding
+        level: Master
+        icon: fa-solid fa-laptop
+        details: Python, Bash, Git, data modelling, data reduction pipelines
+        keywords: "Python, Bash, Git, data modelling, data reduction pipelines"
+
+    Languages:
+      - name: Spanish
+        summary: "Native speaker"
+
+      - name: English
+        summary: "Fluent"
+
+    Interests:
+      - label: Star formation
+        name: Star formation
+        icon: fa-solid fa-tag
+        keywords: "High-mass star formation, disk kinematics, radiative transfer modelling"
+        details: "High-mass star formation, disk kinematics, radiative transfer modelling"
+
+      - label: Hobbies
+        name: Hobbies
+        icon: fa-solid fa-tag
+        keywords: "Cycling, photography"
+        details: "Cycling, photography"
 
 #    Volunteer:
 #      - company: People's Climate March
@@ -117,33 +390,6 @@ cv:
 #        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
 #        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
 #
-    Skills:
-      - name: Astrophysics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Kinematics modelling, ALMA data reduction"
-
-      - name: Programming/coding
-        level: Master
-        icon: fa-solid fa-laptop
-        keywords: "Python, bash, git, data modelling, data reduction pipelines"
-
-    Languages:
-      - name: Spanish
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Star formation
-        icon: fa-solid fa-tag
-        keywords: "High-mass star formation, Disk kinematics, Radiative transfer modelling"
-
-      - name: Hobbies
-        icon: fa-solid fa-tag
-        keywords: "cycling, photography"
-
 #    Certificates:
 #      - name: Machine Learning
 #        date: 2018-01-01
@@ -159,25 +405,6 @@ cv:
 #        date: 2018-01-01
 #        issuer: Stanford University
 #        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: DIHCA
-        summary: Study of high-mass star forming regions with high-resolution ALMA observations.
-        highlights:
-          - Gas kinematic studies
-          - Streamer and kinematics modeling
-        start_date: 2020
-        end_date: now
-
-      - name: ALMA-IMF Large Program
-        summary: Member of data reduction team
-        start_date: 2021
-        end_date: now
-
-      - name: ALMA-UNIC Large Program
-        summary: Member of data reduction team
-        start_date: 2024
-        end_date: now
 
 #    References:
 #      - name: Professor John Doe

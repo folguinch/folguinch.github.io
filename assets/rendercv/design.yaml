@@ -5,3 +5,19 @@ design:
     size: a4
     show_footer: false
     show_top_note: false
+
+  header:
+   connections:
+     display_urls_instead_of_usernames: true
+
+  templates:
+    education_entry:
+      main_column: |-
+        **INSTITUTION**, AREA
+        SUPERVISOR
+        SUMMARY
+        HIGHLIGHTS
+      degree_column: '**DEGREE**'
+      date_and_location_column: |-
+        LOCATION
+        DATE
