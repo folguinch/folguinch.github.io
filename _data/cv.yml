@@ -5,1288 +5,1288 @@ cv:
   location: Yukawa Institute for Theoretical Physics, Kyoto University, Kitashirakawa
     Oiwakecho, Kyoto 606-8502, Japan
   social_networks:
-  - network: ORCID
-    username: 0000-0002-8250-6827
-  - network: GitHub
-    username: folguinch
-  - network: LinkedIn
-    username: folguin
+    - network: ORCID
+      username: 0000-0002-8250-6827
+    - network: GitHub
+      username: folguinch
+    - network: LinkedIn
+      username: folguin
   sections:
     Experience:
-    - company: Yukawa Institute for Theoretical Physiscs, Kyoto University
-      position: Project Assistant Professor
-      location: Kyoto, JP
-      start_date: 2024-09
-      end_date: present
-      summary: Study of disk kinematics in high-mass star forming regions.
-      highlights:
-      - Disk kinematics from ALMA observations of 30 high-mass fields.
-      - Streamer and kinematics models in a high-mass YSO at high-resolution with
-        ALMA.
-    - company: Institute of Astronomy, National Tsing Hua University
-      position: Postdoctoral Researcher
-      location: Hsinchu, TW
-      start_date: 2017-09
-      end_date: 2024-08
-      summary: Data reduction and analysis of ALMA observations of high-mass star
-        forming regions.
-      highlights:
-      - Start of DIHCA project.
+      - company: Yukawa Institute for Theoretical Physiscs, Kyoto University
+        position: Project Assistant Professor
+        location: Kyoto, JP
+        start_date: 2024-09
+        end_date: present
+        summary: Study of disk kinematics in high-mass star forming regions.
+        highlights:
+          - Disk kinematics from ALMA observations of 30 high-mass fields.
+          - Streamer and kinematics models in a high-mass YSO at high-resolution with
+            ALMA.
+      - company: Institute of Astronomy, National Tsing Hua University
+        position: Postdoctoral Researcher
+        location: Hsinchu, TW
+        start_date: 2017-09
+        end_date: 2024-08
+        summary: Data reduction and analysis of ALMA observations of high-mass star
+          forming regions.
+        highlights:
+          - Start of DIHCA project.
     Education:
-    - institution: University of Leeds
-      location: Leeds, UK
-      url: https://www.leeds.ac.uk/
-      area: Astrophysics
-      supervisor: 'Supervisor: Prof. Melvin Hoare'
-      studyType: PhD
-      degree: PhD
-      start_date: 2013
-      end_date: 2017
-      score: ''
-      courses: ''
-      summary: Analysis and 3-D radiative transfer modelling of multi-wavelength high-resolution
-        continuum and molecular line data of high-mass cores
-      highlights:
-      - 'Thesis: [*The circumstellar matter distribution of massive young stellar
-        objects*](http://etheses.whiterose.ac.uk/17246/)'
-      - Massive young stellar objects may be resolved at 70 micron in Herschel Hi-GAL
-        observations depending on their luminosity and distance.
-      - Detailed multi-wavelength radiative transfer modelling of the high-mass YSO
-        AFGL 2591.
-    - institution: Universidad de Chile
-      location: Santiago, Chile
-      area: Astronomy
-      studyType: MSc
-      degree: MSc
-      supervisor: 'Supervisor: Prof. Diego Mardones'
-      start_date: 2010
-      end_date: 2012
-      summary: Analysis and 3-D radiative transfer modelling of multi-wavelength high-resolution
-        continuum and molecular line data of high-mass cores
-      highlights:
-        - "Thesis: *Physical properties of dense cores using sub-mm observations*"
-        - Radiative transfer modelling of APEX/LABOCA observations of 17 high-mass clumps.
-        - Analysis of IRAM 30m telescope CO data from jet/outflow emission (guided by
-          Prof. Bertrand Lefloch at IPAG, France, 2009)
-    - institution: Universidad de Chile
-      location: Santiago, Chile
-      area: Astronomy
-      studyType: BS
-      degree: BS
-      start_date: 2005
-      end_date: 2009
-      highlights:
-      - Analysis of the (sub)mm spectral index distribution of dense cores from APEX/LABOCA
-        and SEST/SIMBA maps (guided by Prof. Guido Garay and Prof. Diego Mardones,
-        2009)
-      - Spectroscopic distances of nearby stars (guided by Prof. Edgardo Costa, 2008)
-      - Study of the dust mass and temperature of dense cores from APEX/LABOCA maps
-        (guided by Prof. Diego Mardones and Prof. Guido Garay, 2007)
+      - institution: University of Leeds
+        location: Leeds, UK
+        url: https://www.leeds.ac.uk/
+        area: Astrophysics
+        supervisor: "Supervisor: Prof. Melvin Hoare"
+        studyType: PhD
+        degree: PhD
+        start_date: 2013
+        end_date: 2017
+        score: ""
+        courses: ""
+        summary: Analysis and 3-D radiative transfer modelling of multi-wavelength high-resolution
+          continuum and molecular line data of high-mass cores
+        highlights:
+          - "Thesis: [*The circumstellar matter distribution of massive young stellar
+            objects*](http://etheses.whiterose.ac.uk/17246/)"
+          - Massive young stellar objects may be resolved at 70 micron in Herschel Hi-GAL
+            observations depending on their luminosity and distance.
+          - Detailed multi-wavelength radiative transfer modelling of the high-mass YSO
+            AFGL 2591.
+      - institution: Universidad de Chile
+        location: Santiago, Chile
+        area: Astronomy
+        studyType: MSc
+        degree: MSc
+        supervisor: "Supervisor: Prof. Diego Mardones"
+        start_date: 2010
+        end_date: 2012
+        summary: Analysis and 3-D radiative transfer modelling of multi-wavelength high-resolution
+          continuum and molecular line data of high-mass cores
+        highlights:
+          - "Thesis: *Physical properties of dense cores using sub-mm observations*"
+          - Radiative transfer modelling of APEX/LABOCA observations of 17 high-mass clumps.
+          - Analysis of IRAM 30m telescope CO data from jet/outflow emission (guided by
+            Prof. Bertrand Lefloch at IPAG, France, 2009)
+      - institution: Universidad de Chile
+        location: Santiago, Chile
+        area: Astronomy
+        studyType: BS
+        degree: BS
+        start_date: 2005
+        end_date: 2009
+        highlights:
+          - Analysis of the (sub)mm spectral index distribution of dense cores from APEX/LABOCA
+            and SEST/SIMBA maps (guided by Prof. Guido Garay and Prof. Diego Mardones,
+            2009)
+          - Spectroscopic distances of nearby stars (guided by Prof. Edgardo Costa, 2008)
+          - Study of the dust mass and temperature of dense cores from APEX/LABOCA maps
+            (guided by Prof. Diego Mardones and Prof. Guido Garay, 2007)
     Projects:
-    - name: Digging into the Interior of Hot Cores with ALMA (DIHCA)
-      summary: Study of high-mass star forming regions with high-resolution ALMA observations.
-      highlights:
-      - Data reduction leader responsible of delivering science-ready data
-      - Gas kinematic studies
-      - Streamer and kinematics modeling
-      - 5 DIHCA publications, including one kinematics review paper
-      start_date: 2020
-      end_date: present
-    - name: ALMA-UNIC Large Program
-      summary: Co-lead of data reduction team
-      start_date: 2024
-      end_date: present
-      highlights:
-      - Data reduction pipeline developer
-      - Data reduction and imaging of giant molecular clouds at early stages
-    - name: ALMA-IMF Large Program
-      summary: Member of data reduction team
-      start_date: 2021
-      end_date: present
-      highlights:
-      - Data reduction and imaging of molecular clumps forming high-mass stars
+      - name: Digging into the Interior of Hot Cores with ALMA (DIHCA)
+        summary: Study of high-mass star forming regions with high-resolution ALMA observations.
+        highlights:
+          - Data reduction leader responsible of delivering science-ready data
+          - Gas kinematic studies
+          - Streamer and kinematics modeling
+          - 5 DIHCA publications, including one kinematics review paper
+        start_date: 2020
+        end_date: present
+      - name: ALMA-UNIC Large Program
+        summary: Co-lead of data reduction team
+        start_date: 2024
+        end_date: present
+        highlights:
+          - Data reduction pipeline developer
+          - Data reduction and imaging of giant molecular clouds at early stages
+      - name: ALMA-IMF Large Program
+        summary: Member of data reduction team
+        start_date: 2021
+        end_date: present
+        highlights:
+          - Data reduction and imaging of molecular clumps forming high-mass stars
     selected_publications:
-    - title: "Digging into the Interior of Hot Cores with ALMA (DIHCA). VII. Disk\
-        \ Candidates around High-mass Stars and Evidence of Anisotropic Infall"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Yoko Oya
-      - Adam Ginsburg
-      - Maria T. Beltrán
-      - Kaho Morii
-      - Roberto Galván-Madrid
-      - Huei-Ru Vivien Chen
-      - Qiuyi Luo
-      - Kei E. I. Tanaka
-      - et al.
-      date: 2026-03
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ae3bcd
-    - title: "Massive extended streamers feed high-mass young stars"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Adam Ginsburg
-      - Huei-Ru Vivien Chen
-      - Kei E. I. Tanaka
-      - Xing Lu
-      - Kaho Morii
-      - Fumitaka Nakamura
-      - Shanghuo Li
-      - Yu Cheng
-      - et al.
-      date: 2025-08
-      journal: Science Advances
-      doi: 10.1126/sciadv.adw4512
-    - title: "Digging into the Interior of Hot Cores with ALMA: Spiral Accretion into\
-        \ the High-mass Protostellar Core G336.01-0.82"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Huei-Ru Vivien Chen
-      - Xing Lu
-      - Yoko Oya
-      - Qizhou Zhang
-      - Adam Ginsburg
-      - Kotomi Taniguchi
-      - Shanghuo Li
-      - Kaho Morii
-      - Takeshi Sakai
-      - Fumitaka Nakamura
-      date: 2023-12
-      journal: The Astrophysical Journal Letters
-      doi: 10.3847/2041-8213/ad1100
+      - title: "Digging into the Interior of Hot Cores with ALMA (DIHCA). VII. Disk\
+          \ Candidates around High-mass Stars and Evidence of Anisotropic Infall"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Yoko Oya
+          - Adam Ginsburg
+          - Maria T. Beltrán
+          - Kaho Morii
+          - Roberto Galván-Madrid
+          - Huei-Ru Vivien Chen
+          - Qiuyi Luo
+          - Kei E. I. Tanaka
+          - et al.
+        date: 2026-03
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ae3bcd
+      - title: "Massive extended streamers feed high-mass young stars"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Adam Ginsburg
+          - Huei-Ru Vivien Chen
+          - Kei E. I. Tanaka
+          - Xing Lu
+          - Kaho Morii
+          - Fumitaka Nakamura
+          - Shanghuo Li
+          - Yu Cheng
+          - et al.
+        date: 2025-08
+        journal: Science Advances
+        doi: 10.1126/sciadv.adw4512
+      - title: "Digging into the Interior of Hot Cores with ALMA: Spiral Accretion into\
+          \ the High-mass Protostellar Core G336.01-0.82"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Huei-Ru Vivien Chen
+          - Xing Lu
+          - Yoko Oya
+          - Qizhou Zhang
+          - Adam Ginsburg
+          - Kotomi Taniguchi
+          - Shanghuo Li
+          - Kaho Morii
+          - Takeshi Sakai
+          - Fumitaka Nakamura
+        date: 2023-12
+        journal: The Astrophysical Journal Letters
+        doi: 10.3847/2041-8213/ad1100
     Conferences:
-    - name: Star Formation in Different Environments
-      date: 2025-08
-      location: Quy Nhon, Vietnam
-      summary: 'Poster: *Rotation and infall in high-mass YSOs*'
-    - name: Protostar and Planets VII
-      date: 2023-04
-      location: Kyoto, Japan
-      summary: 'Poster: *The zoo of massive YSO disks and substructures at ~100 au
-        scales*'
-    - name: 'ALMA2019: Science Results and Cross-Facility Synergies'
-      date: 2019-10
-      location: Cagliari, Italy
-      summary: 'Poster: *A close-up into the massive YSO SDC335-MM1 with ALMA*'
-    - name: 'Tracing the Flow: Galactic Environments and the Formation of Massive
-        Stars'
-      date: 2018-07
-      location: Lake Windermere, UK
-      summary: 'Presentation: *Density, temperature and kinematics of the MYSO AFGL
-        2591*'
-    - name: 'Magnetic Fields or Turbulence: Which is the critical factor for the formation
-        of stars and planetary disks?'
-      date: 2018-02
-      location: Hsinchu, Taiwan
-      summary: 'Poster: *Inner envelope rotation of the massive YSO GL 2591*'
-    - name: Star Formation 2016
-      date: 2016-08
-      location: Exeter, UK
-      summary: 'Poster and presentation: *The physical properties of the massive YSO
-        AFGL 2591*'
-    - name: Soul of high-mass star formation
-      date: 2015-03
-      location: Puerto Varas, Chile
-      summary: 'Presentation: *The circumstellar matter distribution of the proto-typical
-        MYSO GL 2591*'
+      - name: Star Formation in Different Environments
+        date: 2025-08
+        location: Quy Nhon, Vietnam
+        summary: "Poster: *Rotation and infall in high-mass YSOs*"
+      - name: Protostar and Planets VII
+        date: 2023-04
+        location: Kyoto, Japan
+        summary: "Poster: *The zoo of massive YSO disks and substructures at ~100 au
+          scales*"
+      - name: "ALMA2019: Science Results and Cross-Facility Synergies"
+        date: 2019-10
+        location: Cagliari, Italy
+        summary: "Poster: *A close-up into the massive YSO SDC335-MM1 with ALMA*"
+      - name: "Tracing the Flow: Galactic Environments and the Formation of Massive
+          Stars"
+        date: 2018-07
+        location: Lake Windermere, UK
+        summary: "Presentation: *Density, temperature and kinematics of the MYSO AFGL
+          2591*"
+      - name: "Magnetic Fields or Turbulence: Which is the critical factor for the formation
+          of stars and planetary disks?"
+        date: 2018-02
+        location: Hsinchu, Taiwan
+        summary: "Poster: *Inner envelope rotation of the massive YSO GL 2591*"
+      - name: Star Formation 2016
+        date: 2016-08
+        location: Exeter, UK
+        summary: "Poster and presentation: *The physical properties of the massive YSO
+          AFGL 2591*"
+      - name: Soul of high-mass star formation
+        date: 2015-03
+        location: Puerto Varas, Chile
+        summary: "Presentation: *The circumstellar matter distribution of the proto-typical
+          MYSO GL 2591*"
     Meetings:
-    - name: ALMA/45m/ASTE Users Meeting 2026
-      date: 2026-12
-      location: Tokyo, Japan
-      summary: 'Presentation: *Gas kinematics in high-mass YSOs with ALMA*'
-    - name: Keihan Astrophysics Meeting Fall 2026
-      date: 2026-10
-      location: Kyoto, Japan
-      summary: 'Presentation: *Rotation and infall in high-mass YSOs'
-    - name: ASJ Spring Annual Meeting
-      date: 2026-09
-      location: Okayama, Japan
-      summary: 'Presentation: *Gas kinematics in the potential high-mass binary NGC6334
-        ALMAe9*'
-    - name: ASJ Spring Annual Meeting
-      date: 2026-03
-      location: Kyoto, Japan
-    - name: NTHU star/planet formation and astrochemistry
-      date: 2025-12
-      location: Hsinchu, Taiwan
-      summary: 'Invited talk: *Disk candidates in high-mass hot cores with ALMA*'
-    - name: ALMA/45m/ASTE Users Meeting
-      date: 2015-12
-      location: Tokyo, Japan
-      summary: 'Presentation: *Disk candidates in high-mass hot cores with ALMA*'
-    - name: East Asia ALMA Science Workshop
-      date: 2025-09
-      location: Kagoshima, Japan
-      summary: 'Presentation: *Rotation and infall in high-mass YSOs*'
-    - name: ASJ Autumn Annual Meeting
-      date: 2025-09
-      location: Shimonoseki, Japan
-      summary: 'Presentation: *Rotation and infall in high-mass hot cores*'
-    - name: East Asia ALMA Science and Data Analysis Workshops
-      date: 2024-07
-      location: Seoul, South Korea
-      highlights:
-      - 'Presentation: *Inflows in the high-mass YSO G336.01-0.82: from envelope into
-        the disk*'
-      - Data analysis workshop mentor
-    - name: ASROC Annual Meeting
-      date: 2024-05
-      location: Changhua, Taiwan
-      summary: 'Poster: *Inflows in G336.01-0.82: from envelope into the disk*'
-    - name: ASROC Annual Meeting
-      date: 2023-05
-      location: Kaohsiung, Taiwan
-      summary: 'Presentation: *Infall streams in the high-mass protostellar core G336.01-0.82*'
-    - name: East Asia ALMA Science Workshop
-      date: 2023-02
-      location: New Taipei City, Taiwan
-      summary: 'Presentation: *Spiral features in high-mass protostellar cores at
-        100 au scales*'
-    - name: ASROC Annual Meeting
-      date: 2020-09
-      location: Taipei, Taiwan
-      summary: 'Presentation: *Looking into the high-mass star-forming core G335.579-0.272
-        MM1 with ALMA*'
-    - name: East Asia ALMA Science Workshop
-      date: 2020-02
-      location: Taipei, Taiwan
-      summary: 'Presentation: *Dissecting the massive YSO G335-MM1: a potential multiple
-        system?*'
-    - name: ASROC Annual Meeting
-      date: 2019-05
-      location: Taichung, Taiwan
-      summary: 'Poster: *Density, temperature and kinematics of the massive proto-star
-        GL 2591*'
-    - name: East Asia ALMA Science Workshop
-      date: 2017-11
-      location: Daejeon, South Korea
-      summary: 'Presentation: *The physical properties of massive young stellar objects*'
-    - name: Northern Star Formation Meeting
-      date: 2016-09
-      location: Leeds, UK
-      summary: 'Presentation: *The circumstellar matter distribution of AFGL 2591*'
-    - name: Postgraduate symposium
-      date: 2014-04
-      location: Leeds, UK
-      summary: 'Poster: *The circumstellar matter distribution of the proto-typical
-        massive protostar AFGL 2591*'
-    - name: Anglo-French Star Formation Meeting
-      date: 2013-07
-      location: Leeds, UK
-      summary: 'Presentation: *Studying the matter distribution of MYSOs with Herschel
-        70 μm imaging*'
+      - name: ALMA/45m/ASTE Users Meeting 2026
+        date: 2026-12
+        location: Tokyo, Japan
+        summary: "Presentation: *Gas kinematics in high-mass YSOs with ALMA*"
+      - name: Keihan Astrophysics Meeting Fall 2026
+        date: 2026-10
+        location: Kyoto, Japan
+        summary: "Presentation: *Rotation and infall in high-mass YSOs"
+      - name: ASJ Spring Annual Meeting
+        date: 2026-09
+        location: Okayama, Japan
+        summary: "Presentation: *Gas kinematics in the potential high-mass binary NGC6334
+          ALMAe9*"
+      - name: ASJ Spring Annual Meeting
+        date: 2026-03
+        location: Kyoto, Japan
+      - name: NTHU star/planet formation and astrochemistry
+        date: 2025-12
+        location: Hsinchu, Taiwan
+        summary: "Invited talk: *Disk candidates in high-mass hot cores with ALMA*"
+      - name: ALMA/45m/ASTE Users Meeting
+        date: 2015-12
+        location: Tokyo, Japan
+        summary: "Presentation: *Disk candidates in high-mass hot cores with ALMA*"
+      - name: East Asia ALMA Science Workshop
+        date: 2025-09
+        location: Kagoshima, Japan
+        summary: "Presentation: *Rotation and infall in high-mass YSOs*"
+      - name: ASJ Autumn Annual Meeting
+        date: 2025-09
+        location: Shimonoseki, Japan
+        summary: "Presentation: *Rotation and infall in high-mass hot cores*"
+      - name: East Asia ALMA Science and Data Analysis Workshops
+        date: 2024-07
+        location: Seoul, South Korea
+        highlights:
+          - "Presentation: *Inflows in the high-mass YSO G336.01-0.82: from envelope into
+            the disk*"
+          - Data analysis workshop mentor
+      - name: ASROC Annual Meeting
+        date: 2024-05
+        location: Changhua, Taiwan
+        summary: "Poster: *Inflows in G336.01-0.82: from envelope into the disk*"
+      - name: ASROC Annual Meeting
+        date: 2023-05
+        location: Kaohsiung, Taiwan
+        summary: "Presentation: *Infall streams in the high-mass protostellar core G336.01-0.82*"
+      - name: East Asia ALMA Science Workshop
+        date: 2023-02
+        location: New Taipei City, Taiwan
+        summary: "Presentation: *Spiral features in high-mass protostellar cores at
+          100 au scales*"
+      - name: ASROC Annual Meeting
+        date: 2020-09
+        location: Taipei, Taiwan
+        summary: "Presentation: *Looking into the high-mass star-forming core G335.579-0.272
+          MM1 with ALMA*"
+      - name: East Asia ALMA Science Workshop
+        date: 2020-02
+        location: Taipei, Taiwan
+        summary: "Presentation: *Dissecting the massive YSO G335-MM1: a potential multiple
+          system?*"
+      - name: ASROC Annual Meeting
+        date: 2019-05
+        location: Taichung, Taiwan
+        summary: "Poster: *Density, temperature and kinematics of the massive proto-star
+          GL 2591*"
+      - name: East Asia ALMA Science Workshop
+        date: 2017-11
+        location: Daejeon, South Korea
+        summary: "Presentation: *The physical properties of massive young stellar objects*"
+      - name: Northern Star Formation Meeting
+        date: 2016-09
+        location: Leeds, UK
+        summary: "Presentation: *The circumstellar matter distribution of AFGL 2591*"
+      - name: Postgraduate symposium
+        date: 2014-04
+        location: Leeds, UK
+        summary: "Poster: *The circumstellar matter distribution of the proto-typical
+          massive protostar AFGL 2591*"
+      - name: Anglo-French Star Formation Meeting
+        date: 2013-07
+        location: Leeds, UK
+        summary: "Presentation: *Studying the matter distribution of MYSOs with Herschel
+          70 μm imaging*"
     Workshops:
-    - name: 16th Synthesis Imaging Workshop
-      date: 2018-05
-      location: Socorro, US
-    - name: IRAM 30m summer school
-      date: 2011-09
-      location: Granada, Spain
-    - name: ALMA Early Science Users Workshop
-      date: 2011-05
-      location: Santiago, Chile
-    - name: Workshop on Star Formation and Galaxies with Early ALMA
-      date: 2010-12
-      location: Santiago, Chile
-    - name: 'Workshop on Star Formation: The Pre-ALMA Stage'
-      date: 2009-07
-      location: Santiago, Chile
+      - name: 16th Synthesis Imaging Workshop
+        date: 2018-05
+        location: Socorro, US
+      - name: IRAM 30m summer school
+        date: 2011-09
+        location: Granada, Spain
+      - name: ALMA Early Science Users Workshop
+        date: 2011-05
+        location: Santiago, Chile
+      - name: Workshop on Star Formation and Galaxies with Early ALMA
+        date: 2010-12
+        location: Santiago, Chile
+      - name: "Workshop on Star Formation: The Pre-ALMA Stage"
+        date: 2009-07
+        location: Santiago, Chile
     Observations:
-    - name: Accepted ALMA proposals
-      highlights:
-      - '*Feeding high-mass protostars* (B rank 2025)'
-      - '*Infall and rotation at the edge of MYSO disks* (C rank 2024-2025)'
-    - name: JPS observations at JCMT
-      date: 2014
-    - name: ASTE
-      date: 2011
-    - name: IRAM 30m summer school
-      date: 2011
-    - name: CTIO 1.5m telescope
-      date: 2008
+      - name: Accepted ALMA proposals
+        highlights:
+          - "*Feeding high-mass protostars* (B rank 2025)"
+          - "*Infall and rotation at the edge of MYSO disks* (C rank 2024-2025)"
+      - name: JPS observations at JCMT
+        date: 2014
+      - name: ASTE
+        date: 2011
+      - name: IRAM 30m summer school
+        date: 2011
+      - name: CTIO 1.5m telescope
+        date: 2008
     Teaching:
-    - position: Demonstrator
-      start_date: 2013
-      end_date: 2017
-      company: University of Leeds
-      location: Leeds, UK
-      highlights:
-      - '*Advanced Experimental Techniques and Analysis* (7 terms)'
-      - '*Computing 2* (2 terms)'
-      - '*Physics Laboratory for Geophysicists* (1 term)}'
-    - position: Teaching Assistant
-      start_date: 2009
-      end_date: 2012
-      company: Universidad de Chile
-      location: Santiago, Chile
-      highlights:
-      - '*Introductory Astronomy* (5 terms)'
-      - '*Stellar Astrophysics* (2 terms)'
+      - position: Demonstrator
+        start_date: 2013
+        end_date: 2017
+        company: University of Leeds
+        location: Leeds, UK
+        highlights:
+          - "*Advanced Experimental Techniques and Analysis* (7 terms)"
+          - "*Computing 2* (2 terms)"
+          - "*Physics Laboratory for Geophysicists* (1 term)}"
+      - position: Teaching Assistant
+        start_date: 2009
+        end_date: 2012
+        company: Universidad de Chile
+        location: Santiago, Chile
+        highlights:
+          - "*Introductory Astronomy* (5 terms)"
+          - "*Stellar Astrophysics* (2 terms)"
     Skills:
-    - label: Astrophysics
-      name: Astrophysics
-      level: Master
-      icon: fa-solid fa-hashtag
-      details: Kinematics modelling, ALMA data reduction (CASA)
-      keywords: Kinematics modelling, ALMA data reduction (CASA)
-    - label: Programming/coding
-      name: Programming/coding
-      level: Master
-      icon: fa-solid fa-laptop
-      details: Python, Bash, Git, data modelling, data reduction pipelines
-      keywords: Python, Bash, Git, data modelling, data reduction pipelines
+      - label: Astrophysics
+        name: Astrophysics
+        level: Master
+        icon: fa-solid fa-hashtag
+        details: Kinematics modelling, ALMA data reduction (CASA)
+        keywords: Kinematics modelling, ALMA data reduction (CASA)
+      - label: Programming/coding
+        name: Programming/coding
+        level: Master
+        icon: fa-solid fa-laptop
+        details: Python, Bash, Git, data modelling, data reduction pipelines
+        keywords: Python, Bash, Git, data modelling, data reduction pipelines
     Languages:
-    - name: Spanish
-      summary: Native speaker
-    - name: English
-      summary: Fluent
+      - name: Spanish
+        summary: Native speaker
+      - name: English
+        summary: Fluent
     Interests:
-    - label: Star formation
-      name: Star formation
-      icon: fa-solid fa-tag
-      keywords: High-mass star formation, disk kinematics, radiative transfer modelling
-      details: High-mass star formation, disk kinematics, radiative transfer modelling
-    - label: Hobbies
-      name: Hobbies
-      icon: fa-solid fa-tag
-      keywords: Cycling, photography
-      details: Cycling, photography
+      - label: Star formation
+        name: Star formation
+        icon: fa-solid fa-tag
+        keywords: High-mass star formation, disk kinematics, radiative transfer modelling
+        details: High-mass star formation, disk kinematics, radiative transfer modelling
+      - label: Hobbies
+        name: Hobbies
+        icon: fa-solid fa-tag
+        keywords: Cycling, photography
+        details: Cycling, photography
     publications:
-    - title: "[8] Digging into the Interior of Hot Cores with ALMA (DIHCA). VIII.\
-        \ Feeding a High-mass Binary System in the Making"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Yoko Oya
-      - Patricio Sanhueza
-      - Kaho Morii
-      - Shanghuo Li
-      - Kotomi Taniguchi
-      - Huei-Ru Vivien Chen
-      - Yu Cheng
-      - Qiuyi Luo
-      - Qizhou Zhang
-      - et al.
-      date: 2026-12
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/aebc71
-    - title: "[7] Digging into the Interior of Hot Cores with ALMA (DIHCA). VII. Disk\
-        \ Candidates around High-mass Stars and Evidence of Anisotropic Infall"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Yoko Oya
-      - Adam Ginsburg
-      - Maria T. Beltrán
-      - Kaho Morii
-      - Roberto Galván-Madrid
-      - Huei-Ru Vivien Chen
-      - Qiuyi Luo
-      - Kei E. I. Tanaka
-      - et al.
-      date: 2026-03
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ae3bcd
-    - title: "[6] Massive extended streamers feed high-mass young stars"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Adam Ginsburg
-      - Huei-Ru Vivien Chen
-      - Kei E. I. Tanaka
-      - Xing Lu
-      - Kaho Morii
-      - Fumitaka Nakamura
-      - Shanghuo Li
-      - Yu Cheng
-      - et al.
-      date: 2025-08
-      journal: Science Advances
-      doi: 10.1126/sciadv.adw4512
-    - title: "[5] Digging into the Interior of Hot Cores with ALMA: Spiral Accretion\
-        \ into the High-mass Protostellar Core G336.01-0.82"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Huei-Ru Vivien Chen
-      - Xing Lu
-      - Yoko Oya
-      - Qizhou Zhang
-      - Adam Ginsburg
-      - Kotomi Taniguchi
-      - Shanghuo Li
-      - Kaho Morii
-      - Takeshi Sakai
-      - Fumitaka Nakamura
-      date: 2023-12
-      journal: The Astrophysical Journal Letters
-      doi: 10.3847/2041-8213/ad1100
-    - title: "[4] Digging into the Interior of Hot Cores with ALMA (DIHCA). II. Exploring\
-        \ the Inner Binary (Multiple) System Embedded in G335 MM1 ALMA1"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Adam Ginsburg
-      - Huei-Ru Vivien Chen
-      - Qizhou Zhang
-      - Shanghuo Li
-      - Xing Lu
-      - Takeshi Sakai
-      date: 2022-04
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ac5bd8
-    - title: "[3] Digging into the Interior of Hot Cores with ALMA (DIHCA). I. Dissecting\
-        \ the High-mass Star-forming Core G335.579-0.292 MM1"
-      authors:
-      - '**Fernando A. Olguin**'
-      - Patricio Sanhueza
-      - Andrés E. Guzmán
-      - Xing Lu
-      - Kazuya Saigo
-      - Qizhou Zhang
-      - Andrea Silva
-      - Huei-Ru Vivien Chen
-      - Shanghuo Li
-      - Satoshi Ohashi
-      - Fumitaka Nakamura
-      - Takeshi Sakai
-      - Benjamin Wu
-      date: 2021-03
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/abde3f
-    - title: "[2] Multiwavelength modelling of the circumstellar environment of the\
-        \ massive protostar AFGL 2591 VLA 3"
-      authors:
-      - '**F. A. Olguin**'
-      - M. G. Hoare
-      - K. G. Johnston
-      - F. Motte
-      - H. -R. V. Chen
-      - H. Beuther
-      - J. C. Mottram
-      - A. Ahmadi
-      - C. Gieser
-      - D. Semenov
-      - T. Peters
-      - A. Palau
-      - P. D. Klaassen
-      - R. Kuiper
-      - Á. Sánchez-Monge
-      - Th Henning
-      date: 2020-11
-      journal: Monthly Notices of the Royal Astronomical Society
-      doi: 10.1093/mnras/staa2406
-    - title: "[1] Herschel Hi-GAL imaging of massive young stellar objects"
-      authors:
-      - '**F. A. Olguin**'
-      - M. G. Hoare
-      - H. E. Wheelwright
-      - S. J. Clay
-      - W. -J. de Wit
-      - I. Rafiq
-      - S. Pezzuto
-      - S. Molinari
-      date: 2015-05
-      journal: Monthly Notices of the Royal Astronomical Society
-      doi: 10.1093/mnras/stv401
-    - title: "[45] Estimation of the magnetic field strength from ALMA dust polarization\
-        \ in the protocluster G327.29"
-      authors:
-      - A. Koley
-      - P. Sanhueza
-      - A. M. Stutz
-      - J. Liu
-      - P. Saha
-      - '**F. A. Olguin**'
-      - A. Ginsburg
-      - N. Sandoval-Garrido
-      - N. Castro-Toledo
-      date: 2026-11
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202660048
-      role: 'Role: *Provide comments*'
-      separator: '---'
-    - title: "[44] Magnetic Fields in Massive Star-forming Regions (MagMaR). IX. Radiative\
-        \ Torque Alignment and Disruption in NGC 6334I"
-      authors:
-      - Vineet Rawat
-      - Thiem Hoang
-      - Patricio Sanhueza
-      - Ian W. Stephens
-      - Manuel Fernández López
-      - Paulo Cortés
-      - Jihye Hwang
-      - Junhao Liu
-      - Kaho Morii
-      - Josep Miquel Girart
-      - et al.
-      date: 2026-11
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/aea3f6
-      role: 'Role: *Provide comments*'
-    - title: "[43] ALMA-IMF: XXII. Role of core subfragmentation in the IMF origin:\
-        \ Hierarchical mass cascade in W43-MM1"
-      authors:
-      - F. Motte
-      - N. Le Nestour
-      - R. Veyry
-      - N. Brouillet
-      - T. Nony
-      - B. Thomasson
-      - F. Louvet
-      - I. Joncour
-      - E. Moraux
-      - A. Men'shchikov
-      - et al.
-      date: 2026-09
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202660192
-      role: 'Role: *Provide comments*'
-    - title: "[42] Magnetic fields in massive star-forming regions (MagMaR): VIII.\
-        \ Magnetic field overrun by gravity in GGD 27's accretion streamers"
-      authors:
-      - M. Fernández-López
-      - J. A. López-Vázquez
-      - J. M. Girart
-      - P. Sanhueza
-      - L. A. Zapata
-      - P. C. Cortés
-      - H. Beuther
-      - G. Busquet
-      - I. W. Stephens
-      - K. Morii
-      - et al.
-      date: 2026-09
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202661350
-      role: 'Role: *Provide comments*'
-    - title: "[41] Magnetic fields in massive star-forming regions (MagMaR): VII.\
-        \ The dynamical importance of B-fields in the massive protocluster W33 A"
-      authors:
-      - F. Xu
-      - Q. Zhang
-      - P. Sanhueza
-      - K. Wang
-      - H. B. Liu
-      - H. Beuther
-      - W. Jiao
-      - C. Wang
-      - P. C. Cortés
-      - P. M. Koch
-      - et al.
-      date: 2026-09
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202558322
-      role: 'Role: *Provide comments*'
-    - title: "[40] The dominance of turbulence over magnetism in the formation of\
-        \ massive star cluster seeds"
-      authors:
-      - Junhao Liu
-      - Patricio Sanhueza
-      - Piyali Saha
-      - Kaho Morii
-      - Josep Miquel Girart
-      - Qizhou Zhang
-      - Fumitaka Nakamura
-      - Paulo C. Cortés
-      - Valeska Valdivia
-      - Beno\^\it Commer\ccon
-      - et al.
-      date: 2026-08
-      journal: Nature Astronomy
-      doi: 10.1038/s41550-026-02873-y
-      role: 'Role: *Provide comments*'
-    - title: "[39] The Keplerian Disk, Envelope, and Streamers Surrounding an Early\
-        \ O-type Protostar in the Sagittarius C Cloud of the Central Molecular Zone"
-      authors:
-      - Jixiang Weng
-      - Xing Lu
-      - Yu Cheng
-      - Hongping Deng
-      - Xiaofeng Mai
-      - Suinan Zhang
-      - Cara Battersby
-      - Adam Ginsburg
-      - Elisabeth A. C. Mills
-      - Yichen Zhang
-      - et al.
-      date: 2026-06
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ae6813
-      role: 'Role: *Provide comments*'
-    - title: "[38] Digging into the Interior of Hot Cores with ALMA (DIHCA). VI. The\
-        \ Formation of Low-mass Multiple Systems in High-mass Cluster-forming Regions"
-      authors:
-      - Qiu-yi Luo
-      - Patricio Sanhueza
-      - Stella S. R. Offner
-      - '**Fernando Olguin**'
-      - Adam Ginsburg
-      - Fumitaka Nakamura
-      - Kaho Morii
-      - Yu Cheng
-      - Kei E. I. Tanaka
-      - Junhao Liu
-      - et al.
-      date: 2026-03
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ae371f
-      role: 'Role: *Provide comments*'
-    - title: "[37] The ALMA Survey of 70 \\textmum Dark High-mass Clumps in Early\
-        \ Stages (ASHES). XIII. Core Mass Function, Lifetime, and Growth of Prestellar\
-        \ Cores"
-      authors:
-      - Kaho Morii
-      - Patricio Sanhueza
-      - Qizhou Zhang
-      - Giovanni Sabatini
-      - Shanghuo Li
-      - Fabien Louvet
-      - Henrik Beuther
-      - '**Fernando A. Olguin**'
-      - Shuting Lin
-      - Daniel Tafoya
-      - et al.
-      date: 2026-02
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ae25f6
-      role: 'Role: *Provide comments*'
-    - title: "[36] Magnetic Fields in Massive Star-forming Regions (MagMaR). VI. Magnetic\
-        \ Field Dragging in the Filamentary High-mass Star-forming Region G35.20─0.74N\
-        \ Due to Gravity"
-      authors:
-      - Jihye Hwang
-      - Patricio Sanhueza
-      - Josep Miquel Girart
-      - Ian W. Stephens
-      - Maria T. Beltrán
-      - Chi Yan Law
-      - Qizhou Zhang
-      - Junhao Liu
-      - Paulo Cortés
-      - '**Fernando A. Olguin**'
-      - et al.
-      date: 2026-01
-      journal: The Astronomical Journal
-      doi: 10.3847/1538-3881/ae18c9
-      role: 'Role: *Provide comments*'
-    - title: "[35] Detection of a septuple stellar system in formation via disk fragmentation"
-      authors:
-      - Shanghuo Li
-      - Henrik Beuther
-      - André Oliva
-      - Vardan G. Elbakyan
-      - Stella S. R. Offner
-      - Rolf Kuiper
-      - Keping Qiu
-      - Xing Lu
-      - Patricio Sanhueza
-      - Huei-Ru Vivien Chen
-      - et al.
-      date: 2025-12
-      journal: Nature Astronomy
-      doi: 10.1038/s41550-025-02682-9
-      role: 'Role: *Provide comments*'
-    - title: "[34] ALMA-IMF. XX. Core Fragmentation in the W51 High-mass Star-forming\
-        \ Region"
-      authors:
-      - T. Yoo
-      - A. Ginsburg
-      - J. Braine
-      - N. Budaiev
-      - F. Louvet
-      - F. Motte
-      - A. M. Stutz
-      - B. Thomasson
-      - M. Armante
-      - M. Bonfand
-      - et al.
-      date: 2025-12
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ae0619
-      role: 'Role: *Provide comments*'
-    - title: "[33] Digging Into the Interior of Hot Cores with ALMA (DIHCA). V. Deuterium\
-        \ Fractionation of Methanol"
-      authors:
-      - Takeshi Sakai
-      - Nobuhito Shiomura
-      - Patricio Sanhueza
-      - Kenji Furuya
-      - '**Fernando A. Olguin**'
-      - Ken'ichi Tatematsu
-      - Yuri Aikawa
-      - Kotomi Taniguchi
-      - Huei-Ru Vivien Chen
-      - Kaho Morii
-      - et al.
-      date: 2025-04
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/adba5a
-      role: 'Role: *Provide comments*'
-    - title: "[32] Hierarchical accretion flow from the G351 infrared dark filament\
-        \ to its central cores"
-      authors:
-      - H. Beuther
-      - '**F. A. Olguin**'
-      - P. Sanhueza
-      - N. Cunningham
-      - A. Ginsburg
-      date: 2025-03
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202452754
-      role: 'Role: *Provide comments*'
-    - title: "[31] Magnetic Fields in Massive Star-forming Regions (MagMaR). V. The\
-        \ Magnetic Field at the Onset of High-mass Star Formation"
-      authors:
-      - Patricio Sanhueza
-      - Junhao Liu
-      - Kaho Morii
-      - Josep Miquel Girart
-      - Qizhou Zhang
-      - Ian W. Stephens
-      - James M. Jackson
-      - Paulo C. Cortés
-      - Patrick M. Koch
-      - Claudia J. Cyganowski
-      - et al.
-      date: 2025-02
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ad9d40
-      role: 'Role: *Provide comments*'
-    - title: "[30] ALMA-IMF: XVI. Mass-averaged temperature of cores and protostellar\
-        \ luminosities in the ALMA-IMF protoclusters"
-      authors:
-      - F. Motte
-      - Y. Pouteau
-      - T. Nony
-      - P. Dell'Ova
-      - A. Gusdorf
-      - N. Brouillet
-      - A. M. Stutz
-      - S. Bontemps
-      - A. Ginsburg
-      - T. Csengeri
-      - et al.
-      date: 2025-02
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202451931
-      role: 'Role: *Provide comments*'
-    - title: "[29] Digging into the Interior of Hot Cores with ALMA (DIHCA). IV. Fragmentation\
-        \ in High-mass Star-forming Clumps"
-      authors:
-      - Kousuke Ishihara
-      - Patricio Sanhueza
-      - Fumitaka Nakamura
-      - Masao Saito
-      - Huei-Ru Vivien Chen
-      - Shanghuo Li
-      - '**Fernando Olguin**'
-      - Kotomi Taniguchi
-      - Kaho Morii
-      - Xing Lu
-      - et al.
-      date: 2024-10
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ad630f
-      role: 'Role: *Provide comments*'
-    - title: "[28] ALMA-IMF: XV. Core mass function in the high-mass star formation\
-        \ regime"
-      authors:
-      - F. Louvet
-      - P. Sanhueza
-      - A. Stutz
-      - A. Men'shchikov
-      - F. Motte
-      - R. Galván-Madrid
-      - S. Bontemps
-      - Y. Pouteau
-      - A. Ginsburg
-      - T. Csengeri
-      - et al.
-      date: 2024-10
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202345986
-      role: 'Role: *Provide comments*'
-    - title: "[27] MagMaR III\\textemdashResisting the Pressure, Is the Magnetic Field\
-        \ Overwhelmed in NGC6334I?"
-      authors:
-      - Paulo C. Cortés
-      - Josep M. Girart
-      - Patricio Sanhueza
-      - Junhao Liu
-      - Sergio Martín
-      - Ian W. Stephens
-      - Henrik Beuther
-      - Patrick M. Koch
-      - M. Fernández-López
-      - Álvaro Sánchez-Monge
-      - et al.
-      date: 2024-09
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ad59a7
-      role: 'Role: *Provide comments*'
-    - title: "[26] Magnetic Fields in Massive Star-forming Regions (MagMaR): Unveiling\
-        \ an Hourglass Magnetic Field in G333.46─0.16 Using ALMA"
-      authors:
-      - Piyali Saha
-      - Patricio Sanhueza
-      - Marco Padovani
-      - Josep M. Girart
-      - Paulo C. Cortés
-      - Kaho Morii
-      - Junhao Liu
-      - Á. Sánchez-Monge
-      - Daniele Galli
-      - Shantanu Basu
-      - et al.
-      date: 2024-09
-      journal: The Astrophysical Journal Letters
-      doi: 10.3847/2041-8213/ad660c
-      role: 'Role: *Provide comments*'
-    - title: "[25] ALMA-IMF: XIII. N$_2$H$^+$ kinematic analysis of the intermediate\
-        \ protocluster G353.41"
-      authors:
-      - R. H. Álvarez-Gutiérrez
-      - A. M. Stutz
-      - N. Sandoval-Garrido
-      - F. Louvet
-      - F. Motte
-      - R. Galván-Madrid
-      - N. Cunningham
-      - P. Sanhueza
-      - M. Bonfand
-      - S. Bontemps
-      - et al.
-      date: 2024-09
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202450321
-      role: 'Role: *Provide comments*'
-    - title: "[24] ALMA-IMF. XI. The sample of hot core candidates: A rich population\
-        \ of young high-mass protostars unveiled by the emission of methyl formate"
-      authors:
-      - M. Bonfand
-      - T. Csengeri
-      - S. Bontemps
-      - N. Brouillet
-      - F. Motte
-      - F. Louvet
-      - A. Ginsburg
-      - N. Cunningham
-      - R. Galván-Madrid
-      - F. Herpin
-      - et al.
-      date: 2024-07
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202347856
-      role: 'Role: *Provide comments*'
-    - title: "[23] ALMA-IMF. XII. Point-process mapping of 15 massive protoclusters"
-      authors:
-      - P. Dell'Ova
-      - F. Motte
-      - A. Gusdorf
-      - Y. Pouteau
-      - A. Men'shchikov
-      - D. Díaz-González
-      - R. Galván-Madrid
-      - P. Lesaffre
-      - P. Didelon
-      - A. M. Stutz
-      - et al.
-      date: 2024-07
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202348984
-      role: 'Role: *Provide comments*'
-    - title: "[22] A study of Galactic Plane Planck Galactic cold clumps observed\
-        \ by SCOPE and the JCMT Plane Survey"
-      authors:
-      - D. J. Eden
-      - Tie Liu
-      - T. J. T. Moore
-      - J. Di Francesco
-      - G. Fuller
-      - Kee-Tae Kim
-      - Di Li
-      - S.-Y. Liu
-      - R. Plume
-      - Ken'ichi Tatematsu
-      - et al.
-      date: 2024-06
-      journal: Monthly Notices of the Royal Astronomical Society
-      doi: 10.1093/mnras/stae1179
-      role: 'Role: *Provide comments*'
-    - title: "[21] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
-        \ Early Stages (ASHES). XI. Statistical Study of Early Fragmentation"
-      authors:
-      - Kaho Morii
-      - Patricio Sanhueza
-      - Qizhou Zhang
-      - Fumitaka Nakamura
-      - Shanghuo Li
-      - Giovanni Sabatini
-      - '**Fernando A. Olguin**'
-      - Henrik Beuther
-      - Daniel Tafoya
-      - Natsuko Izumi
-      - et al.
-      date: 2024-05
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ad32d0
-      role: 'Role: *Provide comments*'
-    - title: "[20] Observations of high-order multiplicity in a high-mass stellar\
-        \ protocluster"
-      authors:
-      - Shanghuo Li
-      - Patricio Sanhueza
-      - Henrik Beuther
-      - Huei-Ru Vivien Chen
-      - Rolf Kuiper
-      - '**Fernando A. Olguin**'
-      - Ralph E. Pudritz
-      - Ian W. Stephens
-      - Qizhou Zhang
-      - Fumitaka Nakamura
-      - et al.
-      date: 2024-04
-      journal: Nature Astronomy
-      doi: 10.1038/s41550-023-02181-9
-      role: 'Role: *Provide comments*'
-    - title: "[19] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
-        \ Early Stages (ASHES). X. Hot Gas Reveals Deeply Embedded Star Formation"
-      authors:
-      - Natsuko Izumi
-      - Patricio Sanhueza
-      - Patrick M. Koch
-      - Xing Lu
-      - Shanghuo Li
-      - Giovanni Sabatini
-      - '**Fernando A. Olguin**'
-      - Qizhou Zhang
-      - Fumitaka Nakamura
-      - Ken'ichi Tatematsu
-      - et al.
-      date: 2024-03
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ad18c6
-      role: 'Role: *Provide comments*'
-    - title: "[18] ALMA-IMF. IX. Catalog and Physical Properties of 315 SiO Outflow\
-        \ Candidates in 15 Massive Protoclusters"
-      authors:
-      - A. P. M. Towner
-      - A. Ginsburg
-      - P. Dell'Ova
-      - A. Gusdorf
-      - S. Bontemps
-      - T. Csengeri
-      - R. Galván-Madrid
-      - F. K. Louvet
-      - F. Motte
-      - P. Sanhueza
-      - et al.
-      date: 2024-01
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ad0786
-      role: 'Role: *Provide comments*'
-    - title: "[17] ALMA-IMF. VII. First release of the full spectral line cubes: Core\
-        \ kinematics traced by DCN J = (3‒2)"
-      authors:
-      - N. Cunningham
-      - A. Ginsburg
-      - R. Galván-Madrid
-      - F. Motte
-      - T. Csengeri
-      - A. M. Stutz
-      - M. Fernández-López
-      - R. H. Álvarez-Gutiérrez
-      - M. Armante
-      - T. Baug
-      - et al.
-      date: 2023-10
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202245429
-      role: 'Role: *Provide comments*'
-    - title: "[16] Digging into the Interior of Hot Cores with the ALMA (DIHCA). III.\
-        \ The Chemical Link between NH$_2$CHO, HNCO, and H$_2$CO"
-      authors:
-      - Kotomi Taniguchi
-      - Patricio Sanhueza
-      - '**Fernando A. Olguin**'
-      - Prasanta Gorai
-      - Ankan Das
-      - Fumitaka Nakamura
-      - Masao Saito
-      - Qizhou Zhang
-      - Xing Lu
-      - Shanghuo Li
-      - et al.
-      date: 2023-06
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/acca1d
-      role: 'Role: *Provide comments*'
-    - title: "[15] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
-        \ Early Stages (ASHES). IX. Physical Properties and Spatial Distribution of\
-        \ Cores in IRDCs"
-      authors:
-      - Kaho Morii
-      - Patricio Sanhueza
-      - Fumitaka Nakamura
-      - Qizhou Zhang
-      - Giovanni Sabatini
-      - Henrik Beuther
-      - Xing Lu
-      - Shanghuo Li
-      - Guido Garay
-      - James M. Jackson
-      - et al.
-      date: 2023-06
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/acccea
-      role: 'Role: *Provide comments*'
-    - title: "[14] ALMA-IMF. V. Prestellar and protostellar core populations in the\
-        \ W43 cloud complex"
-      authors:
-      - T. Nony
-      - R. Galván-Madrid
-      - F. Motte
-      - Y. Pouteau
-      - N. Cunningham
-      - F. Louvet
-      - A. M. Stutz
-      - B. Lefloch
-      - S. Bontemps
-      - N. Brouillet
-      - et al.
-      date: 2023-06
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202244762
-      role: 'Role: *Provide comments*'
-    - title: "[13] ALMA-IMF. VI. Investigating the origin of stellar masses: Core\
-        \ mass function evolution in the W43-MM2&MM3 mini-starburst"
-      authors:
-      - Y. Pouteau
-      - F. Motte
-      - T. Nony
-      - M. González
-      - I. Joncour
-      - J.-F. Robitaille
-      - G. Busquet
-      - R. Galván-Madrid
-      - A. Gusdorf
-      - P. Hennebelle
-      - et al.
-      date: 2023-06
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202244776
-      role: 'Role: *Provide comments*'
-    - title: "[12] Salt-bearing Disk Candidates around High-mass Young Stellar Objects"
-      authors:
-      - Adam Ginsburg
-      - Brett A. McGuire
-      - Patricio Sanhueza
-      - '**Fernando Olguin**'
-      - Luke T. Maud
-      - Kei E. I. Tanaka
-      - Yichen Zhang
-      - Henrik Beuther
-      - Nick Indriolo
-      date: 2023-01
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ac9f4a
-      role: 'Role: *Provide comments*'
-    - title: "[11] ALMA-IMF. III. Investigating the origin of stellar masses: top-heavy\
-        \ core mass function in the W43-MM2&MM3 mini-starburst"
-      authors:
-      - Y. Pouteau
-      - F. Motte
-      - T. Nony
-      - R. Galván-Madrid
-      - A. Men'shchikov
-      - S. Bontemps
-      - J.-F. Robitaille
-      - F. Louvet
-      - A. Ginsburg
-      - F. Herpin
-      - et al.
-      date: 2022-08
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202142951
-      role: 'Role: *Provide comments*'
-    - title: "[10] ALMA-IMF. I. Investigating the origin of stellar masses: Introduction\
-        \ to the Large Program and first results"
-      authors:
-      - F. Motte
-      - S. Bontemps
-      - T. Csengeri
-      - Y. Pouteau
-      - F. Louvet
-      - A. M. Stutz
-      - N. Cunningham
-      - A. López-Sepulcre
-      - N. Brouillet
-      - R. Galván-Madrid
-      - et al.
-      date: 2022-06
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202141677
-      role: 'Role: *Provide comments*'
-    - title: "[9] ALMA-IMF. II. Investigating the origin of stellar masses: Continuum\
-        \ images and data processing"
-      authors:
-      - A. Ginsburg
-      - T. Csengeri
-      - R. Galván-Madrid
-      - N. Cunningham
-      - R. H. Álvarez-Gutiérrez
-      - T. Baug
-      - M. Bonfand
-      - S. Bontemps
-      - G. Busquet
-      - D. J. Díaz-González
-      - et al.
-      date: 2022-06
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/202141681
-      role: 'Role: *Provide comments*'
-    - title: "[8] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
-        \ Early Stages (ASHES). IV. Star Formation Signatures in G023.477"
-      authors:
-      - Kaho Morii
-      - Patricio Sanhueza
-      - Fumitaka Nakamura
-      - James M. Jackson
-      - Shanghuo Li
-      - Henrik Beuther
-      - Qizhou Zhang
-      - Siyi Feng
-      - Daniel Tafoya
-      - Andrés E. Guzmán
-      - et al.
-      date: 2021-12
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ac2365
-      role: 'Role: *Provide comments*'
-    - title: "[7] Magnetic Fields in Massive Star-forming Regions (MagMaR). II. Tomography\
-        \ through Dust and Molecular Line Polarization in NGC 6334I(N)"
-      authors:
-      - Paulo C. Cortés
-      - Patricio Sanhueza
-      - Martin Houde
-      - Sergio Martín
-      - Charles L. H. Hull
-      - Josep M. Girart
-      - Qizhou Zhang
-      - Manuel Fernandez-Lopez
-      - Luis A. Zapata
-      - Ian W. Stephens
-      - et al.
-      date: 2021-12
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ac28a1
-      role: 'Role: *Provide comments*'
-    - title: "[6] Gravity-driven Magnetic Field at 1000 au Scales in High-mass Star\
-        \ Formation"
-      authors:
-      - Patricio Sanhueza
-      - Josep Miquel Girart
-      - Marco Padovani
-      - Daniele Galli
-      - Charles L. H. Hull
-      - Qizhou Zhang
-      - Paulo Cortes
-      - Ian W. Stephens
-      - Manuel Fernández-López
-      - James M. Jackson
-      - et al.
-      date: 2021-07
-      journal: The Astrophysical Journal Letters
-      doi: 10.3847/2041-8213/ac081c
-      role: 'Role: *Provide comments*'
-    - title: "[5] Filamentary Accretion Flows in the Infrared Dark Cloud G14.225-0.506\
-        \ Revealed by ALMA"
-      authors:
-      - Huei-Ru Vivien Chen
-      - Qizhou Zhang
-      - M. C. H. Wright
-      - Gemma Busquet
-      - Yuxin Lin
-      - Hauyu Baobab Liu
-      - '**F. A. Olguin**'
-      - Patricio Sanhueza
-      - Fumitaka Nakamura
-      - Aina Palau
-      - et al.
-      date: 2019-04
-      journal: The Astrophysical Journal
-      doi: 10.3847/1538-4357/ab0f3e
-      role: 'Role: *Provide comments*'
-    - title: "[4] The protoplanetary system HD 100546 in H\\ensuremath\\alpha polarized\
-        \ light from SPHERE/ZIMPOL. A bar-like structure across the disk gap?"
-      authors:
-      - I. Mendigutía
-      - R. D. Oudmaijer
-      - A. Garufi
-      - S. L. Lumsden
-      - N. Huélamo
-      - A. Cheetham
-      - W. J. de Wit
-      - B. Norris
-      - '**F. A. Olguin**'
-      - P. Tuthill
-      date: 2017-12
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/201731131
-      role: 'Role: *Provide comments*'
-    - title: "[3] The JCMT Plane Survey: first complete data release - emission maps\
-        \ and compact source catalogue"
-      authors:
-      - D. J. Eden
-      - T. J. T. Moore
-      - R. Plume
-      - J. S. Urquhart
-      - M. A. Thompson
-      - H. Parsons
-      - J. T. Dempsey
-      - A. J. Rigby
-      - L. K. Morgan
-      - H. S. Thomas
-      - et al.
-      date: 2017-08
-      journal: Monthly Notices of the Royal Astronomical Society
-      doi: 10.1093/mnras/stx874
-      role: 'Role: *Provide comments*'
-    - title: "[2] The JCMT Plane Survey: early results from the \\ensuremath\\ell\
-        \ = 30\\textdegree field"
-      authors:
-      - T. J. T. Moore
-      - R. Plume
-      - M. A. Thompson
-      - H. Parsons
-      - J. S. Urquhart
-      - D. J. Eden
-      - J. T. Dempsey
-      - L. K. Morgan
-      - H. S. Thomas
-      - J. Buckle
-      - et al.
-      date: 2015-11
-      journal: Monthly Notices of the Royal Astronomical Society
-      doi: 10.1093/mnras/stv1833
-      role: 'Role: *Provide comments*'
-    - title: "[1] SDC13 infrared dark clouds: Longitudinally collapsing filaments?"
-      authors:
-      - N. Peretto
-      - G. A. Fuller
-      - Ph. André
-      - D. Arzoumanian
-      - V. M. Rivilla
-      - S. Bardeau
-      - S. Duarte Puertas
-      - J. P. Guzman Fernandez
-      - C. Lenfestey
-      - G.-X. Li
-      - et al.
-      date: 2014-01
-      journal: Astronomy & Astrophysics
-      doi: 10.1051/0004-6361/201322172
-      role: 'Role: *Provide comments*'
+      - title: "[8] Digging into the Interior of Hot Cores with ALMA (DIHCA). VIII.\
+          \ Feeding a High-mass Binary System in the Making"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Yoko Oya
+          - Patricio Sanhueza
+          - Kaho Morii
+          - Shanghuo Li
+          - Kotomi Taniguchi
+          - Huei-Ru Vivien Chen
+          - Yu Cheng
+          - Qiuyi Luo
+          - Qizhou Zhang
+          - et al.
+        date: 2026-12
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/aebc71
+      - title: "[7] Digging into the Interior of Hot Cores with ALMA (DIHCA). VII. Disk\
+          \ Candidates around High-mass Stars and Evidence of Anisotropic Infall"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Yoko Oya
+          - Adam Ginsburg
+          - Maria T. Beltrán
+          - Kaho Morii
+          - Roberto Galván-Madrid
+          - Huei-Ru Vivien Chen
+          - Qiuyi Luo
+          - Kei E. I. Tanaka
+          - et al.
+        date: 2026-03
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ae3bcd
+      - title: "[6] Massive extended streamers feed high-mass young stars"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Adam Ginsburg
+          - Huei-Ru Vivien Chen
+          - Kei E. I. Tanaka
+          - Xing Lu
+          - Kaho Morii
+          - Fumitaka Nakamura
+          - Shanghuo Li
+          - Yu Cheng
+          - et al.
+        date: 2025-08
+        journal: Science Advances
+        doi: 10.1126/sciadv.adw4512
+      - title: "[5] Digging into the Interior of Hot Cores with ALMA: Spiral Accretion\
+          \ into the High-mass Protostellar Core G336.01-0.82"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Huei-Ru Vivien Chen
+          - Xing Lu
+          - Yoko Oya
+          - Qizhou Zhang
+          - Adam Ginsburg
+          - Kotomi Taniguchi
+          - Shanghuo Li
+          - Kaho Morii
+          - Takeshi Sakai
+          - Fumitaka Nakamura
+        date: 2023-12
+        journal: The Astrophysical Journal Letters
+        doi: 10.3847/2041-8213/ad1100
+      - title: "[4] Digging into the Interior of Hot Cores with ALMA (DIHCA). II. Exploring\
+          \ the Inner Binary (Multiple) System Embedded in G335 MM1 ALMA1"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Adam Ginsburg
+          - Huei-Ru Vivien Chen
+          - Qizhou Zhang
+          - Shanghuo Li
+          - Xing Lu
+          - Takeshi Sakai
+        date: 2022-04
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ac5bd8
+      - title: "[3] Digging into the Interior of Hot Cores with ALMA (DIHCA). I. Dissecting\
+          \ the High-mass Star-forming Core G335.579-0.292 MM1"
+        authors:
+          - "**Fernando A. Olguin**"
+          - Patricio Sanhueza
+          - Andrés E. Guzmán
+          - Xing Lu
+          - Kazuya Saigo
+          - Qizhou Zhang
+          - Andrea Silva
+          - Huei-Ru Vivien Chen
+          - Shanghuo Li
+          - Satoshi Ohashi
+          - Fumitaka Nakamura
+          - Takeshi Sakai
+          - Benjamin Wu
+        date: 2021-03
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/abde3f
+      - title: "[2] Multiwavelength modelling of the circumstellar environment of the\
+          \ massive protostar AFGL 2591 VLA 3"
+        authors:
+          - "**F. A. Olguin**"
+          - M. G. Hoare
+          - K. G. Johnston
+          - F. Motte
+          - H. -R. V. Chen
+          - H. Beuther
+          - J. C. Mottram
+          - A. Ahmadi
+          - C. Gieser
+          - D. Semenov
+          - T. Peters
+          - A. Palau
+          - P. D. Klaassen
+          - R. Kuiper
+          - Á. Sánchez-Monge
+          - Th Henning
+        date: 2020-11
+        journal: Monthly Notices of the Royal Astronomical Society
+        doi: 10.1093/mnras/staa2406
+      - title: "[1] Herschel Hi-GAL imaging of massive young stellar objects"
+        authors:
+          - "**F. A. Olguin**"
+          - M. G. Hoare
+          - H. E. Wheelwright
+          - S. J. Clay
+          - W. -J. de Wit
+          - I. Rafiq
+          - S. Pezzuto
+          - S. Molinari
+        date: 2015-05
+        journal: Monthly Notices of the Royal Astronomical Society
+        doi: 10.1093/mnras/stv401
+      - title: "[45] Estimation of the magnetic field strength from ALMA dust polarization\
+          \ in the protocluster G327.29"
+        authors:
+          - A. Koley
+          - P. Sanhueza
+          - A. M. Stutz
+          - J. Liu
+          - P. Saha
+          - "**F. A. Olguin**"
+          - A. Ginsburg
+          - N. Sandoval-Garrido
+          - N. Castro-Toledo
+        date: 2026-11
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202660048
+        role: "Role: *Provide comments*"
+        separator: "---"
+      - title: "[44] Magnetic Fields in Massive Star-forming Regions (MagMaR). IX. Radiative\
+          \ Torque Alignment and Disruption in NGC 6334I"
+        authors:
+          - Vineet Rawat
+          - Thiem Hoang
+          - Patricio Sanhueza
+          - Ian W. Stephens
+          - Manuel Fernández López
+          - Paulo Cortés
+          - Jihye Hwang
+          - Junhao Liu
+          - Kaho Morii
+          - Josep Miquel Girart
+          - et al.
+        date: 2026-11
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/aea3f6
+        role: "Role: *Provide comments*"
+      - title: "[43] ALMA-IMF: XXII. Role of core subfragmentation in the IMF origin:\
+          \ Hierarchical mass cascade in W43-MM1"
+        authors:
+          - F. Motte
+          - N. Le Nestour
+          - R. Veyry
+          - N. Brouillet
+          - T. Nony
+          - B. Thomasson
+          - F. Louvet
+          - I. Joncour
+          - E. Moraux
+          - A. Men'shchikov
+          - et al.
+        date: 2026-09
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202660192
+        role: "Role: *Provide comments*"
+      - title: "[42] Magnetic fields in massive star-forming regions (MagMaR): VIII.\
+          \ Magnetic field overrun by gravity in GGD 27's accretion streamers"
+        authors:
+          - M. Fernández-López
+          - J. A. López-Vázquez
+          - J. M. Girart
+          - P. Sanhueza
+          - L. A. Zapata
+          - P. C. Cortés
+          - H. Beuther
+          - G. Busquet
+          - I. W. Stephens
+          - K. Morii
+          - et al.
+        date: 2026-09
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202661350
+        role: "Role: *Provide comments*"
+      - title: "[41] Magnetic fields in massive star-forming regions (MagMaR): VII.\
+          \ The dynamical importance of B-fields in the massive protocluster W33 A"
+        authors:
+          - F. Xu
+          - Q. Zhang
+          - P. Sanhueza
+          - K. Wang
+          - H. B. Liu
+          - H. Beuther
+          - W. Jiao
+          - C. Wang
+          - P. C. Cortés
+          - P. M. Koch
+          - et al.
+        date: 2026-09
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202558322
+        role: "Role: *Provide comments*"
+      - title: "[40] The dominance of turbulence over magnetism in the formation of\
+          \ massive star cluster seeds"
+        authors:
+          - Junhao Liu
+          - Patricio Sanhueza
+          - Piyali Saha
+          - Kaho Morii
+          - Josep Miquel Girart
+          - Qizhou Zhang
+          - Fumitaka Nakamura
+          - Paulo C. Cortés
+          - Valeska Valdivia
+          - Beno\^\it Commer\ccon
+          - et al.
+        date: 2026-08
+        journal: Nature Astronomy
+        doi: 10.1038/s41550-026-02873-y
+        role: "Role: *Provide comments*"
+      - title: "[39] The Keplerian Disk, Envelope, and Streamers Surrounding an Early\
+          \ O-type Protostar in the Sagittarius C Cloud of the Central Molecular Zone"
+        authors:
+          - Jixiang Weng
+          - Xing Lu
+          - Yu Cheng
+          - Hongping Deng
+          - Xiaofeng Mai
+          - Suinan Zhang
+          - Cara Battersby
+          - Adam Ginsburg
+          - Elisabeth A. C. Mills
+          - Yichen Zhang
+          - et al.
+        date: 2026-06
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ae6813
+        role: "Role: *Provide comments*"
+      - title: "[38] Digging into the Interior of Hot Cores with ALMA (DIHCA). VI. The\
+          \ Formation of Low-mass Multiple Systems in High-mass Cluster-forming Regions"
+        authors:
+          - Qiu-yi Luo
+          - Patricio Sanhueza
+          - Stella S. R. Offner
+          - "**Fernando Olguin**"
+          - Adam Ginsburg
+          - Fumitaka Nakamura
+          - Kaho Morii
+          - Yu Cheng
+          - Kei E. I. Tanaka
+          - Junhao Liu
+          - et al.
+        date: 2026-03
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ae371f
+        role: "Role: *Provide comments*"
+      - title: "[37] The ALMA Survey of 70 \\textmum Dark High-mass Clumps in Early\
+          \ Stages (ASHES). XIII. Core Mass Function, Lifetime, and Growth of Prestellar\
+          \ Cores"
+        authors:
+          - Kaho Morii
+          - Patricio Sanhueza
+          - Qizhou Zhang
+          - Giovanni Sabatini
+          - Shanghuo Li
+          - Fabien Louvet
+          - Henrik Beuther
+          - "**Fernando A. Olguin**"
+          - Shuting Lin
+          - Daniel Tafoya
+          - et al.
+        date: 2026-02
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ae25f6
+        role: "Role: *Provide comments*"
+      - title: "[36] Magnetic Fields in Massive Star-forming Regions (MagMaR). VI. Magnetic\
+          \ Field Dragging in the Filamentary High-mass Star-forming Region G35.20─0.74N\
+          \ Due to Gravity"
+        authors:
+          - Jihye Hwang
+          - Patricio Sanhueza
+          - Josep Miquel Girart
+          - Ian W. Stephens
+          - Maria T. Beltrán
+          - Chi Yan Law
+          - Qizhou Zhang
+          - Junhao Liu
+          - Paulo Cortés
+          - "**Fernando A. Olguin**"
+          - et al.
+        date: 2026-01
+        journal: The Astronomical Journal
+        doi: 10.3847/1538-3881/ae18c9
+        role: "Role: *Provide comments*"
+      - title: "[35] Detection of a septuple stellar system in formation via disk fragmentation"
+        authors:
+          - Shanghuo Li
+          - Henrik Beuther
+          - André Oliva
+          - Vardan G. Elbakyan
+          - Stella S. R. Offner
+          - Rolf Kuiper
+          - Keping Qiu
+          - Xing Lu
+          - Patricio Sanhueza
+          - Huei-Ru Vivien Chen
+          - et al.
+        date: 2025-12
+        journal: Nature Astronomy
+        doi: 10.1038/s41550-025-02682-9
+        role: "Role: *Provide comments*"
+      - title: "[34] ALMA-IMF. XX. Core Fragmentation in the W51 High-mass Star-forming\
+          \ Region"
+        authors:
+          - T. Yoo
+          - A. Ginsburg
+          - J. Braine
+          - N. Budaiev
+          - F. Louvet
+          - F. Motte
+          - A. M. Stutz
+          - B. Thomasson
+          - M. Armante
+          - M. Bonfand
+          - et al.
+        date: 2025-12
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ae0619
+        role: "Role: *Provide comments*"
+      - title: "[33] Digging Into the Interior of Hot Cores with ALMA (DIHCA). V. Deuterium\
+          \ Fractionation of Methanol"
+        authors:
+          - Takeshi Sakai
+          - Nobuhito Shiomura
+          - Patricio Sanhueza
+          - Kenji Furuya
+          - "**Fernando A. Olguin**"
+          - Ken'ichi Tatematsu
+          - Yuri Aikawa
+          - Kotomi Taniguchi
+          - Huei-Ru Vivien Chen
+          - Kaho Morii
+          - et al.
+        date: 2025-04
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/adba5a
+        role: "Role: *Provide comments*"
+      - title: "[32] Hierarchical accretion flow from the G351 infrared dark filament\
+          \ to its central cores"
+        authors:
+          - H. Beuther
+          - "**F. A. Olguin**"
+          - P. Sanhueza
+          - N. Cunningham
+          - A. Ginsburg
+        date: 2025-03
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202452754
+        role: "Role: *Provide comments*"
+      - title: "[31] Magnetic Fields in Massive Star-forming Regions (MagMaR). V. The\
+          \ Magnetic Field at the Onset of High-mass Star Formation"
+        authors:
+          - Patricio Sanhueza
+          - Junhao Liu
+          - Kaho Morii
+          - Josep Miquel Girart
+          - Qizhou Zhang
+          - Ian W. Stephens
+          - James M. Jackson
+          - Paulo C. Cortés
+          - Patrick M. Koch
+          - Claudia J. Cyganowski
+          - et al.
+        date: 2025-02
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ad9d40
+        role: "Role: *Provide comments*"
+      - title: "[30] ALMA-IMF: XVI. Mass-averaged temperature of cores and protostellar\
+          \ luminosities in the ALMA-IMF protoclusters"
+        authors:
+          - F. Motte
+          - Y. Pouteau
+          - T. Nony
+          - P. Dell'Ova
+          - A. Gusdorf
+          - N. Brouillet
+          - A. M. Stutz
+          - S. Bontemps
+          - A. Ginsburg
+          - T. Csengeri
+          - et al.
+        date: 2025-02
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202451931
+        role: "Role: *Provide comments*"
+      - title: "[29] Digging into the Interior of Hot Cores with ALMA (DIHCA). IV. Fragmentation\
+          \ in High-mass Star-forming Clumps"
+        authors:
+          - Kousuke Ishihara
+          - Patricio Sanhueza
+          - Fumitaka Nakamura
+          - Masao Saito
+          - Huei-Ru Vivien Chen
+          - Shanghuo Li
+          - "**Fernando Olguin**"
+          - Kotomi Taniguchi
+          - Kaho Morii
+          - Xing Lu
+          - et al.
+        date: 2024-10
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ad630f
+        role: "Role: *Provide comments*"
+      - title: "[28] ALMA-IMF: XV. Core mass function in the high-mass star formation\
+          \ regime"
+        authors:
+          - F. Louvet
+          - P. Sanhueza
+          - A. Stutz
+          - A. Men'shchikov
+          - F. Motte
+          - R. Galván-Madrid
+          - S. Bontemps
+          - Y. Pouteau
+          - A. Ginsburg
+          - T. Csengeri
+          - et al.
+        date: 2024-10
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202345986
+        role: "Role: *Provide comments*"
+      - title: "[27] MagMaR III\\textemdashResisting the Pressure, Is the Magnetic Field\
+          \ Overwhelmed in NGC6334I?"
+        authors:
+          - Paulo C. Cortés
+          - Josep M. Girart
+          - Patricio Sanhueza
+          - Junhao Liu
+          - Sergio Martín
+          - Ian W. Stephens
+          - Henrik Beuther
+          - Patrick M. Koch
+          - M. Fernández-López
+          - Álvaro Sánchez-Monge
+          - et al.
+        date: 2024-09
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ad59a7
+        role: "Role: *Provide comments*"
+      - title: "[26] Magnetic Fields in Massive Star-forming Regions (MagMaR): Unveiling\
+          \ an Hourglass Magnetic Field in G333.46─0.16 Using ALMA"
+        authors:
+          - Piyali Saha
+          - Patricio Sanhueza
+          - Marco Padovani
+          - Josep M. Girart
+          - Paulo C. Cortés
+          - Kaho Morii
+          - Junhao Liu
+          - Á. Sánchez-Monge
+          - Daniele Galli
+          - Shantanu Basu
+          - et al.
+        date: 2024-09
+        journal: The Astrophysical Journal Letters
+        doi: 10.3847/2041-8213/ad660c
+        role: "Role: *Provide comments*"
+      - title: "[25] ALMA-IMF: XIII. N$_2$H$^+$ kinematic analysis of the intermediate\
+          \ protocluster G353.41"
+        authors:
+          - R. H. Álvarez-Gutiérrez
+          - A. M. Stutz
+          - N. Sandoval-Garrido
+          - F. Louvet
+          - F. Motte
+          - R. Galván-Madrid
+          - N. Cunningham
+          - P. Sanhueza
+          - M. Bonfand
+          - S. Bontemps
+          - et al.
+        date: 2024-09
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202450321
+        role: "Role: *Provide comments*"
+      - title: "[24] ALMA-IMF. XI. The sample of hot core candidates: A rich population\
+          \ of young high-mass protostars unveiled by the emission of methyl formate"
+        authors:
+          - M. Bonfand
+          - T. Csengeri
+          - S. Bontemps
+          - N. Brouillet
+          - F. Motte
+          - F. Louvet
+          - A. Ginsburg
+          - N. Cunningham
+          - R. Galván-Madrid
+          - F. Herpin
+          - et al.
+        date: 2024-07
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202347856
+        role: "Role: *Provide comments*"
+      - title: "[23] ALMA-IMF. XII. Point-process mapping of 15 massive protoclusters"
+        authors:
+          - P. Dell'Ova
+          - F. Motte
+          - A. Gusdorf
+          - Y. Pouteau
+          - A. Men'shchikov
+          - D. Díaz-González
+          - R. Galván-Madrid
+          - P. Lesaffre
+          - P. Didelon
+          - A. M. Stutz
+          - et al.
+        date: 2024-07
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202348984
+        role: "Role: *Provide comments*"
+      - title: "[22] A study of Galactic Plane Planck Galactic cold clumps observed\
+          \ by SCOPE and the JCMT Plane Survey"
+        authors:
+          - D. J. Eden
+          - Tie Liu
+          - T. J. T. Moore
+          - J. Di Francesco
+          - G. Fuller
+          - Kee-Tae Kim
+          - Di Li
+          - S.-Y. Liu
+          - R. Plume
+          - Ken'ichi Tatematsu
+          - et al.
+        date: 2024-06
+        journal: Monthly Notices of the Royal Astronomical Society
+        doi: 10.1093/mnras/stae1179
+        role: "Role: *Provide comments*"
+      - title: "[21] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
+          \ Early Stages (ASHES). XI. Statistical Study of Early Fragmentation"
+        authors:
+          - Kaho Morii
+          - Patricio Sanhueza
+          - Qizhou Zhang
+          - Fumitaka Nakamura
+          - Shanghuo Li
+          - Giovanni Sabatini
+          - "**Fernando A. Olguin**"
+          - Henrik Beuther
+          - Daniel Tafoya
+          - Natsuko Izumi
+          - et al.
+        date: 2024-05
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ad32d0
+        role: "Role: *Provide comments*"
+      - title: "[20] Observations of high-order multiplicity in a high-mass stellar\
+          \ protocluster"
+        authors:
+          - Shanghuo Li
+          - Patricio Sanhueza
+          - Henrik Beuther
+          - Huei-Ru Vivien Chen
+          - Rolf Kuiper
+          - "**Fernando A. Olguin**"
+          - Ralph E. Pudritz
+          - Ian W. Stephens
+          - Qizhou Zhang
+          - Fumitaka Nakamura
+          - et al.
+        date: 2024-04
+        journal: Nature Astronomy
+        doi: 10.1038/s41550-023-02181-9
+        role: "Role: *Provide comments*"
+      - title: "[19] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
+          \ Early Stages (ASHES). X. Hot Gas Reveals Deeply Embedded Star Formation"
+        authors:
+          - Natsuko Izumi
+          - Patricio Sanhueza
+          - Patrick M. Koch
+          - Xing Lu
+          - Shanghuo Li
+          - Giovanni Sabatini
+          - "**Fernando A. Olguin**"
+          - Qizhou Zhang
+          - Fumitaka Nakamura
+          - Ken'ichi Tatematsu
+          - et al.
+        date: 2024-03
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ad18c6
+        role: "Role: *Provide comments*"
+      - title: "[18] ALMA-IMF. IX. Catalog and Physical Properties of 315 SiO Outflow\
+          \ Candidates in 15 Massive Protoclusters"
+        authors:
+          - A. P. M. Towner
+          - A. Ginsburg
+          - P. Dell'Ova
+          - A. Gusdorf
+          - S. Bontemps
+          - T. Csengeri
+          - R. Galván-Madrid
+          - F. K. Louvet
+          - F. Motte
+          - P. Sanhueza
+          - et al.
+        date: 2024-01
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ad0786
+        role: "Role: *Provide comments*"
+      - title: "[17] ALMA-IMF. VII. First release of the full spectral line cubes: Core\
+          \ kinematics traced by DCN J = (3‒2)"
+        authors:
+          - N. Cunningham
+          - A. Ginsburg
+          - R. Galván-Madrid
+          - F. Motte
+          - T. Csengeri
+          - A. M. Stutz
+          - M. Fernández-López
+          - R. H. Álvarez-Gutiérrez
+          - M. Armante
+          - T. Baug
+          - et al.
+        date: 2023-10
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202245429
+        role: "Role: *Provide comments*"
+      - title: "[16] Digging into the Interior of Hot Cores with the ALMA (DIHCA). III.\
+          \ The Chemical Link between NH$_2$CHO, HNCO, and H$_2$CO"
+        authors:
+          - Kotomi Taniguchi
+          - Patricio Sanhueza
+          - "**Fernando A. Olguin**"
+          - Prasanta Gorai
+          - Ankan Das
+          - Fumitaka Nakamura
+          - Masao Saito
+          - Qizhou Zhang
+          - Xing Lu
+          - Shanghuo Li
+          - et al.
+        date: 2023-06
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/acca1d
+        role: "Role: *Provide comments*"
+      - title: "[15] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
+          \ Early Stages (ASHES). IX. Physical Properties and Spatial Distribution of\
+          \ Cores in IRDCs"
+        authors:
+          - Kaho Morii
+          - Patricio Sanhueza
+          - Fumitaka Nakamura
+          - Qizhou Zhang
+          - Giovanni Sabatini
+          - Henrik Beuther
+          - Xing Lu
+          - Shanghuo Li
+          - Guido Garay
+          - James M. Jackson
+          - et al.
+        date: 2023-06
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/acccea
+        role: "Role: *Provide comments*"
+      - title: "[14] ALMA-IMF. V. Prestellar and protostellar core populations in the\
+          \ W43 cloud complex"
+        authors:
+          - T. Nony
+          - R. Galván-Madrid
+          - F. Motte
+          - Y. Pouteau
+          - N. Cunningham
+          - F. Louvet
+          - A. M. Stutz
+          - B. Lefloch
+          - S. Bontemps
+          - N. Brouillet
+          - et al.
+        date: 2023-06
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202244762
+        role: "Role: *Provide comments*"
+      - title: "[13] ALMA-IMF. VI. Investigating the origin of stellar masses: Core\
+          \ mass function evolution in the W43-MM2&MM3 mini-starburst"
+        authors:
+          - Y. Pouteau
+          - F. Motte
+          - T. Nony
+          - M. González
+          - I. Joncour
+          - J.-F. Robitaille
+          - G. Busquet
+          - R. Galván-Madrid
+          - A. Gusdorf
+          - P. Hennebelle
+          - et al.
+        date: 2023-06
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202244776
+        role: "Role: *Provide comments*"
+      - title: "[12] Salt-bearing Disk Candidates around High-mass Young Stellar Objects"
+        authors:
+          - Adam Ginsburg
+          - Brett A. McGuire
+          - Patricio Sanhueza
+          - "**Fernando Olguin**"
+          - Luke T. Maud
+          - Kei E. I. Tanaka
+          - Yichen Zhang
+          - Henrik Beuther
+          - Nick Indriolo
+        date: 2023-01
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ac9f4a
+        role: "Role: *Provide comments*"
+      - title: "[11] ALMA-IMF. III. Investigating the origin of stellar masses: top-heavy\
+          \ core mass function in the W43-MM2&MM3 mini-starburst"
+        authors:
+          - Y. Pouteau
+          - F. Motte
+          - T. Nony
+          - R. Galván-Madrid
+          - A. Men'shchikov
+          - S. Bontemps
+          - J.-F. Robitaille
+          - F. Louvet
+          - A. Ginsburg
+          - F. Herpin
+          - et al.
+        date: 2022-08
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202142951
+        role: "Role: *Provide comments*"
+      - title: "[10] ALMA-IMF. I. Investigating the origin of stellar masses: Introduction\
+          \ to the Large Program and first results"
+        authors:
+          - F. Motte
+          - S. Bontemps
+          - T. Csengeri
+          - Y. Pouteau
+          - F. Louvet
+          - A. M. Stutz
+          - N. Cunningham
+          - A. López-Sepulcre
+          - N. Brouillet
+          - R. Galván-Madrid
+          - et al.
+        date: 2022-06
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202141677
+        role: "Role: *Provide comments*"
+      - title: "[9] ALMA-IMF. II. Investigating the origin of stellar masses: Continuum\
+          \ images and data processing"
+        authors:
+          - A. Ginsburg
+          - T. Csengeri
+          - R. Galván-Madrid
+          - N. Cunningham
+          - R. H. Álvarez-Gutiérrez
+          - T. Baug
+          - M. Bonfand
+          - S. Bontemps
+          - G. Busquet
+          - D. J. Díaz-González
+          - et al.
+        date: 2022-06
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/202141681
+        role: "Role: *Provide comments*"
+      - title: "[8] The ALMA Survey of 70 \\ensuremath\\mum Dark High-mass Clumps in\
+          \ Early Stages (ASHES). IV. Star Formation Signatures in G023.477"
+        authors:
+          - Kaho Morii
+          - Patricio Sanhueza
+          - Fumitaka Nakamura
+          - James M. Jackson
+          - Shanghuo Li
+          - Henrik Beuther
+          - Qizhou Zhang
+          - Siyi Feng
+          - Daniel Tafoya
+          - Andrés E. Guzmán
+          - et al.
+        date: 2021-12
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ac2365
+        role: "Role: *Provide comments*"
+      - title: "[7] Magnetic Fields in Massive Star-forming Regions (MagMaR). II. Tomography\
+          \ through Dust and Molecular Line Polarization in NGC 6334I(N)"
+        authors:
+          - Paulo C. Cortés
+          - Patricio Sanhueza
+          - Martin Houde
+          - Sergio Martín
+          - Charles L. H. Hull
+          - Josep M. Girart
+          - Qizhou Zhang
+          - Manuel Fernandez-Lopez
+          - Luis A. Zapata
+          - Ian W. Stephens
+          - et al.
+        date: 2021-12
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ac28a1
+        role: "Role: *Provide comments*"
+      - title: "[6] Gravity-driven Magnetic Field at 1000 au Scales in High-mass Star\
+          \ Formation"
+        authors:
+          - Patricio Sanhueza
+          - Josep Miquel Girart
+          - Marco Padovani
+          - Daniele Galli
+          - Charles L. H. Hull
+          - Qizhou Zhang
+          - Paulo Cortes
+          - Ian W. Stephens
+          - Manuel Fernández-López
+          - James M. Jackson
+          - et al.
+        date: 2021-07
+        journal: The Astrophysical Journal Letters
+        doi: 10.3847/2041-8213/ac081c
+        role: "Role: *Provide comments*"
+      - title: "[5] Filamentary Accretion Flows in the Infrared Dark Cloud G14.225-0.506\
+          \ Revealed by ALMA"
+        authors:
+          - Huei-Ru Vivien Chen
+          - Qizhou Zhang
+          - M. C. H. Wright
+          - Gemma Busquet
+          - Yuxin Lin
+          - Hauyu Baobab Liu
+          - "**F. A. Olguin**"
+          - Patricio Sanhueza
+          - Fumitaka Nakamura
+          - Aina Palau
+          - et al.
+        date: 2019-04
+        journal: The Astrophysical Journal
+        doi: 10.3847/1538-4357/ab0f3e
+        role: "Role: *Provide comments*"
+      - title: "[4] The protoplanetary system HD 100546 in H\\ensuremath\\alpha polarized\
+          \ light from SPHERE/ZIMPOL. A bar-like structure across the disk gap?"
+        authors:
+          - I. Mendigutía
+          - R. D. Oudmaijer
+          - A. Garufi
+          - S. L. Lumsden
+          - N. Huélamo
+          - A. Cheetham
+          - W. J. de Wit
+          - B. Norris
+          - "**F. A. Olguin**"
+          - P. Tuthill
+        date: 2017-12
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/201731131
+        role: "Role: *Provide comments*"
+      - title: "[3] The JCMT Plane Survey: first complete data release - emission maps\
+          \ and compact source catalogue"
+        authors:
+          - D. J. Eden
+          - T. J. T. Moore
+          - R. Plume
+          - J. S. Urquhart
+          - M. A. Thompson
+          - H. Parsons
+          - J. T. Dempsey
+          - A. J. Rigby
+          - L. K. Morgan
+          - H. S. Thomas
+          - et al.
+        date: 2017-08
+        journal: Monthly Notices of the Royal Astronomical Society
+        doi: 10.1093/mnras/stx874
+        role: "Role: *Provide comments*"
+      - title: "[2] The JCMT Plane Survey: early results from the \\ensuremath\\ell\
+          \ = 30\\textdegree field"
+        authors:
+          - T. J. T. Moore
+          - R. Plume
+          - M. A. Thompson
+          - H. Parsons
+          - J. S. Urquhart
+          - D. J. Eden
+          - J. T. Dempsey
+          - L. K. Morgan
+          - H. S. Thomas
+          - J. Buckle
+          - et al.
+        date: 2015-11
+        journal: Monthly Notices of the Royal Astronomical Society
+        doi: 10.1093/mnras/stv1833
+        role: "Role: *Provide comments*"
+      - title: "[1] SDC13 infrared dark clouds: Longitudinally collapsing filaments?"
+        authors:
+          - N. Peretto
+          - G. A. Fuller
+          - Ph. André
+          - D. Arzoumanian
+          - V. M. Rivilla
+          - S. Bardeau
+          - S. Duarte Puertas
+          - J. P. Guzman Fernandez
+          - C. Lenfestey
+          - G.-X. Li
+          - et al.
+        date: 2014-01
+        journal: Astronomy & Astrophysics
+        doi: 10.1051/0004-6361/201322172
+        role: "Role: *Provide comments*"
