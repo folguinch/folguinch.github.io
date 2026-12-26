@@ -89,7 +89,7 @@ On my way south he recommended me to stop at Los Ñadis, instead of stopping at 
 To visit the Cayuqueo glacier, I called several tour companies but they didn't have enough people for a tour.
 Later I learned that I could have gone by bike and then take a boat to see the glacier.
 Either way, I set myself in the [Camping Calafate](https://maps.app.goo.gl/4VEXeiP3Hm67ijNE8) and talking to he owner, she recommended me to just go for the day to Tortel (the day of the ferry).
-So the first thing I did was to book  the ferry ticket and contact the [Refugio Rio Ñadis](https://www.instagram.com/refugiorionadis/) people to let them know I wanted to sleep there.
+So the first thing I did was to book the ferry ticket and contact the [Refugio Rio Ñadis](https://www.instagram.com/refugiorionadis/) people to let them know I wanted to sleep there.
 The Refugio Rio Ñadis doesn't have internet connection, so I was lucky I got a reply while the owner was in Cochrane stocking up.
 With my plans starting to settle, I walked around town to get dinner, buy food for my hike the next day, and visited the Cerro La Cruz lookout for a view of the town.
 Although the town has a brewery, in the information centre they didn't recommend to visit at the moment because they were just starting to produce the beer.

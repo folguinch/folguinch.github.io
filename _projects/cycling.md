@@ -38,7 +38,6 @@ Specs:
 
 {% include figure.liquid path="assets/img/ridgeback.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
 
-
 Specs:
 
 - Reynolds 725 chrome-moly steel frame
@@ -107,7 +106,6 @@ Specs:
 
 2023 - [**Cycling around Taiwan**]({{ '/blog/2023/taiwan_trip_2023/' | relative_url }}) - Light bike packing (Merida Scultura)
 
-
 <div class="container">
   <div class="row row-cols-2">
     <div class="col">
@@ -121,4 +119,3 @@ Specs:
     </div>
   </div>
 </div>
-

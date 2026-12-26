@@ -45,7 +45,6 @@ Once in Mañihuales I got lunch while I waited for my friend to pick me up in hi
     Laguna Esponja at Villa Mañihuales
 </div>
 
-
 ## A weekend with friends
 
 {% include figure.liquid path="assets/img/carretera_austral_036.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -55,7 +54,7 @@ Once in Mañihuales I got lunch while I waited for my friend to pick me up in hi
 </div>
 
 For a long deserved rest, I spent a weekend with a friend from university and his wife.
-They received me in their small but charming house near Mañihuales, with their 3 dogs, chickens and their 2 newly arrived horses (a mare and its foal). 
+They received me in their small but charming house near Mañihuales, with their 3 dogs, chickens and their 2 newly arrived horses (a mare and its foal).
 I enjoyed their cooking and we visited Puerto Aysen, for them it was a monthly trip to restock and for me to get snacks for the following days.
 We took a detour on our way back to visit a waterfall for a lunch/picnic.
 
@@ -71,7 +70,7 @@ The hike took us through a river crossing (where I lost one of my flip-flops), w
 The forest is full of coihue and, at higher altitudes, lenga trees.
 There were also traces of burnt trees from the times these valleys were settled, not by indigenous peoples but by Chileans trying to tame these lands.
 As the path crossed several private lands, it was quiet but we didn't have the chance to see anything else than some birds.
-The final crossing of the river that run across all the private lands was a bit more difficult, but lunch was waiting on the other side. 
+The final crossing of the river that run across all the private lands was a bit more difficult, but lunch was waiting on the other side.
 
 Thanks to my friends, I got a good rest and a warm up for the following days where I included a couple of 100 km rides in succession (something my friend convince me I was capable to do).
 

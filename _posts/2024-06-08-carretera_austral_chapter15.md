@@ -33,7 +33,7 @@ In the front panniers I carried:
 - Stove: [Soto Amicus](https://sotooutdoors.com/product/amicus-stove-with-igniter/)
 - Cook set: [Snow Peak Trek 900](https://www.snowpeak.com/collections/cooksets/products/trek-900-titanium-cookset)
 - Cup: [Snow Peak mug](https://www.snowpeak.com/collections/cups/products/titanium-single-450-cup-mg-043)
-- Foldable sink: [Sea to Summit sink](https://seatosummit.com/products/kitchen-sink) 
+- Foldable sink: [Sea to Summit sink](https://seatosummit.com/products/kitchen-sink)
 - Washing-up liquid: [Sea to Summit - Camp Kitchen Pot Scrubber and Soap](https://seatosummit.com/products/camp-kitchen-pot-scrubber-and-soap)
 - Salt and chili powder
 - Spoon, fork, knife and chopsticks

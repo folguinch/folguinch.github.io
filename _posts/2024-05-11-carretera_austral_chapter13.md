@@ -19,7 +19,7 @@ images:
 </div>
 
 With fresh legs, I started early to catch the ferry to Rio Bravo.
-Aside from the lack of internet connection, I knew this was the first time I would have to find a non-established  place to camp.
+Aside from the lack of internet connection, I knew this was the first time I would have to find a non-established place to camp.
 Other than around Vargas lake or in Caleta Tortel, wild camping is the way to go in this part of the road (at least when I travelled as it turned out).
 
 ## Catching the ferry in Puerto Yungay
@@ -54,7 +54,7 @@ I chatted with him for a few minutes, luckily he was picked up by some guys goin
 
 Once again travelling next to the Baker river, I stopped for some sandwiches.
 So far the road had been relatively flat with nice soft gravel, but as I was getting close to the junction with the road to Caleta Tortel the gravel started to get worse.
-This didn't matter though, right after the junction  the largest climb of the day started.
+This didn't matter though, right after the junction the largest climb of the day started.
 The first few switchbacks offered ample views of the Baker river and the mountains surrounding it.
 Then after the last curve, a few snow flakes started to fall, but the day was still sunny with some clouds over the mountains.
 
@@ -106,7 +106,6 @@ So the next day I woke up early for the last day on the Carretera Austral
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="10147944229" data-style="standard"></div><script src="https://strava-embeds.com/embed.js"></script>
 
 <br/><br/>
-
 
 #### More pictures:
 

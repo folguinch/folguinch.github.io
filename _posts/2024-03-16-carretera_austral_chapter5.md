@@ -62,13 +62,13 @@ I arrived to the parking at noon, had something to eat, refilled the water bottl
 </div>
 
 The paved road was soon replaced by gravel as the road started to travel along the Queulat river.
-The section before the *cuesta* Queulat had some paved sections, part of unfinished works done by a company that ran out of business during  the pandemic, though some people said the company wasn't the best for the job even before.
+The section before the _cuesta_ Queulat had some paved sections, part of unfinished works done by a company that ran out of business during the pandemic, though some people said the company wasn't the best for the job even before.
 Either way, these sections provide a bit of calm from the jumpy road.
 With a wide river head joining the sea at one side, many people say that toninas can be seen in that section, but I wasn't lucky or maybe I was too late.
-As the road was approaching the *cuesta*, I was thinking what would I do I had a mechanical or wasn't able to continue.
+As the road was approaching the _cuesta_, I was thinking what would I do I had a mechanical or wasn't able to continue.
 The road seemed at that point very solitary and quiet, so my mind was going to dark places even in a bright day.
 
-The *cuesta* Queluat is a series of hairpins that climb some 500 m over 5 km in the toughest part, and some people say the most difficult part of the Carretera.
+The _cuesta_ Queluat is a series of hairpins that climb some 500 m over 5 km in the toughest part, and some people say the most difficult part of the Carretera.
 As soon the first hairpin arrived I got into some problems.
 There you can find a path to a waterfall, so I stopped to the side of the road but couldn't find a place to leave the bike (my bike doesn't have a kickstand).
 Even keeping the bight up straight was difficult, more so getting back on the saddle, because the road was dry and covered by loose dust with little grip.

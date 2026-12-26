@@ -25,7 +25,6 @@ The day was beautiful, sunny but not hot, and after riding for a while I passed 
 I will see some of them at the end of my trip, but in the meantime I am on my own.
 Since the road was mostly descending towards Aysen, it took me no time to arrive to the intersection with the road connecting to Coyhaique.
 
-
 ## Waterfalls and the Simpson river
 
 {% include figure.liquid path="assets/img/carretera_austral_022.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}

@@ -92,7 +92,7 @@ cv:
           - Data reduction leader responsible of delivering science-ready data
           - Gas kinematic studies
           - Streamer and kinematics modeling
-          - 5 DIHCA publications, including one kinematics review paper 
+          - 5 DIHCA publications, including one kinematics review paper
         start_date: 2020
         end_date: present
 
@@ -121,7 +121,7 @@ cv:
         date: 2023-04
         location: Kyoto, Japan
         summary: "Poster: *The zoo of massive YSO disks and substructures at ~100 au scales*"
-     
+
       - name: "ALMA2019: Science Results and Cross-Facility Synergies"
         date: 2019-10
         location: Cagliari, Italy
@@ -171,7 +171,7 @@ cv:
         date: 2025-12
         location: Hsinchu, Taiwan
         summary: "Invited talk: *Disk candidates in high-mass hot cores with ALMA*"
-     
+
       - name: "ALMA/45m/ASTE Users Meeting"
         date: 2015-12
         location: Tokyo, Japan
@@ -190,10 +190,10 @@ cv:
       - name: East Asia ALMA Science and Data Analysis Workshops
         date: 2024-07
         location: Seoul, South Korea
-        highlights: 
+        highlights:
           - "Presentation: *Inflows in the high-mass YSO G336.01-0.82: from envelope into the disk*"
           - Data analysis workshop mentor
-  
+
       - name: ASROC Annual Meeting
         date: 2024-05
         location: Changhua, Taiwan
@@ -210,7 +210,7 @@ cv:
         summary: "Presentation: *Spiral features in high-mass protostellar cores at 100 au scales*"
 
       - name: ASROC Annual Meeting
-        date: 2020-09 
+        date: 2020-09
         location: Taipei, Taiwan
         summary: "Presentation: *Looking into the high-mass star-forming core G335.579-0.272 MM1 with ALMA*"
 

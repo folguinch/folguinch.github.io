@@ -159,7 +159,6 @@ Although tired of the gravel, this trip was completely worth it.
     Fox and huemul.
 </div>
 
-
 It was finally time to say goodbye to the Carretera Austral.
 The next morning I took the bus to Caleta Tortel to continue my trip by ferry.
 The day was cold and rainy making it more sad to leave, but the trip was going to continue to southern latitudes.
@@ -183,7 +182,6 @@ All in all, a proper way to say goodbye.
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="10154478093" data-style="standard"></div><script src="https://strava-embeds.com/embed.js"></script>
 
 <br/><br/>
-
 
 #### More pictures:
 

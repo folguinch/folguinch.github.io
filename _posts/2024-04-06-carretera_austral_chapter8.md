@@ -20,7 +20,7 @@ images:
 
 The road between Coyhaique and Villa Cerro Castillo is basically a long climb followed by a final descent.
 Some people break it into 2 days, but since it's paved all the way and being well rested and trained (and pushed by my friend), I decided to do it in one day.
-Straight out of Coyhaique you notice the change in landscape, from the forests of the previous days to mostly pastures. 
+Straight out of Coyhaique you notice the change in landscape, from the forests of the previous days to mostly pastures.
 
 ## First leg to El Blanco
 
@@ -72,7 +72,7 @@ Once in Villa Cerro Castillo, I searched for a camping.
 
 Although I had contacted the owners of a camping site, once I arrived they told me they were actually 5 km away from town.
 In town only one was open, the one from [Turismo al galope](https://turismoalgalope.cl/) at the end of town.
-Once again I was the only one in the camping, but some people arrived with camper vans. 
+Once again I was the only one in the camping, but some people arrived with camper vans.
 The owners told me some foreign cyclists had left the day before, so I was hoping to catch them further south.
 The town is small and walkable, and also have a couple of good restaurants serving huge sandwiches and small stores.
 There is also a cash machine at the petrol station.

@@ -115,13 +115,11 @@ After this long walk I finished the book and sorted my things already dry (inclu
 During our lunch I ordered a bread, which the owner said she will make if she had enough ingredients, and on the last day she came to the refugio to settle the bill, and to bring me a fresh out of the oven bread.
 This bread would keep me going for the next couple of days.
 
-
 #### Maps:
 
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="10147942395" data-style="standard"></div><script src="https://strava-embeds.com/embed.js"></script>
 
 <br/><br/>
-
 
 #### More pictures:
 

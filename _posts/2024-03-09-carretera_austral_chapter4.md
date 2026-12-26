@@ -44,7 +44,7 @@ The confluence is not as majestic as the ones of rivers south of Coyhaique, but 
 
 After this short adventure on gravel, I returned to the hostel to get my bags and resume my trip south.
 The road to Puyuhuapi was flat with a couple of gravel sections where landslides went through the road.
-Since I started later than previous days, I had  a stop for lunch on the side of the road around Risopatron lake.
+Since I started later than previous days, I had a stop for lunch on the side of the road around Risopatron lake.
 By that time the cold head wind and passing clouds that were present leaving La Junta subsided and the day was now bright and sunny.
 Soon after lunch I arrived to Puyuhuapi, so I headed to a cafe for dessert.
 Puyuhuapi is a small town located in the coast of a fjord that is well protected from the sea, so the waters are quiet.
@@ -82,7 +82,7 @@ Before leaving the town, I enjoyed a last visit to the cafe to have a kuchen and
 There were two working camping sites near the park, my first option was slightly after the entrance of the park (further away from Puyuhuapi).
 When I got there, the toilets and showers looked clean, but the sites were not quite ready and you can see that sheep had used them recently for protection.
 So I went to the other option, which was before and further back from the entrance to the park.
-The camping was really nice, with access to a small beach where later that day I saw a martin pescador (common kingfisher), and the next morning the fins of a couple of toninas (Chilean dolphins) going into the fjord for breakfast. 
+The camping was really nice, with access to a small beach where later that day I saw a martin pescador (common kingfisher), and the next morning the fins of a couple of toninas (Chilean dolphins) going into the fjord for breakfast.
 
 So far my food planning had been very poor, I still have food that I brought from Santiago and hadn't used my camping stove.
 Bread had been available throughout the trip, and restaurants/cafes were easy to find.
@@ -100,7 +100,6 @@ Here I planned my next day, which was going to be quite hectic.
 The plan was to wake up early to arrive as soon as the NP opens, hike to the overlook and then continue my trip around noon.
 With 60 km separating the NP and the camping site I planned to stay the day after, including a gravel section with a "cuesta" that many people think is the most difficult of the whole trip, this was going to be the day I would arrive the latest to my next stop so far.
 Without artificial light in the camping, I went straight to sleep after enjoying an amazing sunset.
-
 
 #### Maps:
 
