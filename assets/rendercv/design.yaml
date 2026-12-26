@@ -7,8 +7,8 @@ design:
     show_top_note: false
 
   header:
-   connections:
-     display_urls_instead_of_usernames: true
+    connections:
+      display_urls_instead_of_usernames: true
 
   templates:
     education_entry:
@@ -17,7 +17,7 @@ design:
         SUPERVISOR
         SUMMARY
         HIGHLIGHTS
-      degree_column: '**DEGREE**'
+      degree_column: "**DEGREE**"
       date_and_location_column: |-
         LOCATION
         DATE
