@@ -21,3 +21,10 @@ design:
       date_and_location_column: |-
         LOCATION
         DATE
+    publication_entry:
+      main_column: |-
+        SEPARATOR
+        **TITLE**
+        AUTHORS
+        URL (JOURNAL)
+        ROLE
